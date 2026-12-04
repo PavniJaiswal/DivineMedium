@@ -41,7 +41,7 @@ function setLanguage(lang) {
 
   // Update document title & meta
   if (lang === "hi") {
-    document.title = "DivineMedium | अंशू जैसवाल — समग्र स्वास्थ्य एवं प्राकृतिक उपचार";
+    document.title = "DivineMedium | अंशु जैसवाल — समग्र स्वास्थ्य एवं प्राकृतिक उपचार";
   } else {
     document.title = "DivineMedium | Ansshu Jaiswal — Holistic Wellness & Natural Healing";
   }
@@ -187,7 +187,7 @@ function buildWhatsAppMessage({ id, name, email, phone, modalityLabel, notes }) 
   if (currentLang === "hi") {
     const notesText = notes || "उल्लेखित नहीं";
     return [
-      "नमस्ते अंशू, मैं DivineMedium पर परामर्श बुक करना चाहता/चाहती हूँ।",
+      "नमस्ते अंशु, मैं DivineMedium पर परामर्श बुक करना चाहता/चाहती हूँ।",
       "",
       "*परामर्श अनुरोध विवरण:*",
       `• *नाम:* ${name}`,
@@ -324,6 +324,12 @@ document.addEventListener("DOMContentLoaded", () => {
   if (mobileToggle && navMenu) {
     mobileToggle.addEventListener("click", () => {
       navMenu.classList.toggle("active");
+    });
+
+    document.addEventListener("click", (event) => {
+      if (!navMenu.contains(event.target) && !mobileToggle.contains(event.target)) {
+        navMenu.classList.remove("active");
+      }
     });
 
     navLinks.forEach((link) => {
