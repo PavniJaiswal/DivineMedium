@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Divine Medium by Ansshu Jaiswal - Holistic Wellness Stylesheet
+   DivineMedium by Ansshu Jaiswal - Holistic Wellness Stylesheet
    Themes: Dark (Cosmic Amethyst & Gold) / Light (Serene Ivory & Sacred Gold)
    Bilingual: English & Hindi (Devanagari Optimized Typography & Alignments)
    ========================================================================== */
@@ -492,6 +492,16 @@ h1, h2, h3, h4 {
   flex-shrink: 0;
 }
 
+.header-socials {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mobile-socials {
+  display: none;
+}
+
 /* --------------------------------------------------------------------------
    Theme & Language Controls
    -------------------------------------------------------------------------- */
@@ -608,6 +618,12 @@ h1, h2, h3, h4 {
   color: #ff5e5e;
   border-color: #ff5e5e;
   background: rgba(255, 94, 94, 0.12);
+}
+
+.social-icon-btn.fb-btn:hover {
+  color: #1877f2;
+  border-color: #1877f2;
+  background: rgba(24, 119, 242, 0.12);
 }
 
 .nav-cta {
@@ -937,11 +953,25 @@ h1, h2, h3, h4 {
   background: rgba(255, 94, 94, 0.1);
 }
 
+.social-link-pill.fb:hover {
+  border-color: #1877f2;
+  color: #1877f2;
+  background: rgba(24, 119, 242, 0.1);
+}
+
 .dot-insta {
   width: 8px;
   height: 8px;
   border-radius: 50%;
   background: #e1306c;
+  flex-shrink: 0;
+}
+
+.dot-fb {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #1877f2;
   flex-shrink: 0;
 }
 
@@ -1004,6 +1034,49 @@ h1, h2, h3, h4 {
 .modality-card:hover::before {
   opacity: 1;
 }
+
+/* Ansshu's Holistic Signature Treatments */
+.signature-section {
+  padding: 90px 0;
+  position: relative;
+  background: linear-gradient(180deg, transparent, rgba(212, 175, 55, 0.06), transparent);
+}
+
+.signature-tag { color: var(--color-primary); }
+
+.signature-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.signature-card {
+  padding: 28px 24px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-card);
+  box-shadow: var(--box-shadow-card);
+  transition: var(--transition-smooth);
+}
+
+.signature-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--color-border-glow);
+  box-shadow: var(--box-shadow-card), var(--shadow-gold);
+}
+
+.signature-combination {
+  margin-bottom: 18px;
+  color: var(--color-primary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.signature-card h3 { margin: 0 0 12px; font-family: var(--font-heading); font-size: 1.25rem; }
+.signature-card p { margin: 0; color: var(--color-text-muted); line-height: 1.7; }
+.signature-cta-wrap { margin-top: 34px; text-align: center; }
 
 .card-header {
   display: flex;
@@ -1271,8 +1344,8 @@ h1, h2, h3, h4 {
 
 .social-cards-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 32px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
 }
 
 .social-hub-card {
@@ -1318,6 +1391,11 @@ h1, h2, h3, h4 {
   color: #ffffff;
 }
 
+.hub-icon-wrap.fb {
+  background: #1877f2;
+  color: #ffffff;
+}
+
 .hub-icon-wrap svg {
   width: 28px;
   height: 28px;
@@ -1335,6 +1413,10 @@ h1, h2, h3, h4 {
 
 .hub-badge.yt {
   color: #ff5e5e;
+}
+
+.hub-badge.fb {
+  color: #1877f2;
 }
 
 .hub-header h3 {
@@ -1383,6 +1465,17 @@ h1, h2, h3, h4 {
   background: #ff2a20;
   transform: translateY(-2px);
   box-shadow: 0 8px 25px rgba(230, 33, 23, 0.35);
+}
+
+.btn-facebook {
+  background: #1877f2;
+  color: #ffffff;
+}
+
+.btn-facebook:hover {
+  background: #0d6ae0;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(24, 119, 242, 0.35);
 }
 
 /* ==========================================================================
@@ -1819,6 +1912,12 @@ textarea {
   .modalities-grid {
     grid-template-columns: repeat(2, 1fr);
   }
+  .social-cards-grid {
+    grid-template-columns: 1fr;
+  }
+  .signature-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
   .about-grid, .philosophy-wrapper, .contact-card {
     grid-template-columns: 1fr;
     gap: 40px;
@@ -1862,10 +1961,48 @@ textarea {
   .header-actions {
     gap: 8px;
   }
+  .brand-name {
+    font-size: 1.2rem;
+  }
+  .logo-symbol {
+    width: 40px;
+    height: 40px;
+  }
+  .social-icon-btn,
+  .theme-toggle-btn {
+    width: 34px;
+    height: 34px;
+  }
+  .mobile-socials {
+    display: flex;
+    gap: 16px;
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid var(--color-border);
+  }
+  .mobile-socials a {
+    color: var(--color-primary);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.92rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .header-socials {
+    display: none;
+  }
+  .brand-byline {
+    display: none;
+  }
+  .nav-container {
+    padding: 10px 14px;
+    gap: 10px;
+  }
 }
 
 @media (max-width: 768px) {
-  .modalities-grid, .social-cards-grid {
+  .modalities-grid, .social-cards-grid, .signature-grid {
     grid-template-columns: 1fr;
   }
   .card-title {

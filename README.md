@@ -1,4 +1,4 @@
-# Divine Medium — by Ansshu Jaiswal
+# DivineMedium — by Ansshu Jaiswal
 
 A holistic wellness website dedicated to guiding individuals toward mental, emotional, and physical alignment to live a medicine-free life.
 
@@ -10,6 +10,7 @@ A holistic wellness website dedicated to guiding individuals toward mental, emot
 
 - **Instagram**: [@divinemedium.ansshu](https://www.instagram.com/divinemedium.ansshu)
 - **YouTube**: [@divinemedium.ansshu](https://www.youtube.com/@divinemedium.ansshu)
+- **Facebook**: [DivineMedium — Ansshu](https://www.facebook.com/search/top?q=divine%20medium%20ansshu)
 
 ---
 

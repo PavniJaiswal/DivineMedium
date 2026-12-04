@@ -1,5 +1,5 @@
 /**
- * Divine Medium by Ansshu Jaiswal
+ * DivineMedium by Ansshu Jaiswal
  * Interactive Scripts, Language Switcher (EN / HI) & Theme Manager (Light / Dark)
  */
 
@@ -41,9 +41,9 @@ function setLanguage(lang) {
 
   // Update document title & meta
   if (lang === "hi") {
-    document.title = "डिवाइन मीडियम | अंशु जायसवाल — समग्र स्वास्थ्य एवं प्राकृतिक उपचार";
+    document.title = "DivineMedium | अंशू जैसवाल — समग्र स्वास्थ्य एवं प्राकृतिक उपचार";
   } else {
-    document.title = "Divine Medium | Ansshu Jaiswal — Holistic Wellness & Natural Healing";
+    document.title = "DivineMedium | Ansshu Jaiswal — Holistic Wellness & Natural Healing";
   }
 
   // Update Language Switcher UI buttons
@@ -187,7 +187,7 @@ function buildWhatsAppMessage({ id, name, email, phone, modalityLabel, notes }) 
   if (currentLang === "hi") {
     const notesText = notes || "उल्लेखित नहीं";
     return [
-      "नमस्ते अंशु जी, मैं डिवाइन मीडियम पर परामर्श बुक करना चाहता/चाहती हूँ।",
+      "नमस्ते अंशू, मैं DivineMedium पर परामर्श बुक करना चाहता/चाहती हूँ।",
       "",
       "*परामर्श अनुरोध विवरण:*",
       `• *नाम:* ${name}`,
@@ -201,7 +201,7 @@ function buildWhatsAppMessage({ id, name, email, phone, modalityLabel, notes }) 
 
   const notesText = notes || "Not specified";
   return [
-    "Hello Ansshu Ji, I would like to book a consultation at Divine Medium.",
+    "Hello Ansshu Ji, I would like to book a consultation at DivineMedium.",
     "",
     "*Consultation Request Details:*",
     `• *Name:* ${name}`,

@@ -1,5 +1,5 @@
 /**
- * Divine Medium by Ansshu Jaiswal
+ * DivineMedium by Ansshu Jaiswal
  * Bilingual Translations (English & Hindi)
  */
 
@@ -9,6 +9,7 @@ const translations = {
     "nav.home": "Home",
     "nav.about": "About Ansshu",
     "nav.modalities": "Modalities",
+    "nav.signature": "Signature Treatments",
     "nav.medicineFree": "Medicine-Free Path",
     "nav.community": "Videos & Social",
     "nav.contact": "Contact",
@@ -20,7 +21,7 @@ const translations = {
     // Hero
     "hero.badge": "Holistic Healing & Mind-Body Alignment",
     "hero.title": "Restore Your Natural Balance.<br /><span class=\"gradient-text\">Live a Medicine-Free Life.</span>",
-    "hero.description": "Welcome to <strong>Divine Medium</strong>. Guided by <strong>Ansshu Jaiswal</strong> — Certified Reiki Grandmaster, Hypnotherapist, and Integrative Wellness Coach — we harmonize the body's subtle energies through time-honored modalities to awaken your body’s self-healing intelligence.",
+    "hero.description": "Welcome to <strong>DivineMedium</strong>. Guided by <strong>Ansshu Jaiswal</strong> — Certified Reiki Grandmaster, Hypnotherapist, and Integrative Wellness Coach — we harmonize the body's subtle energies through time-honored modalities to awaken your body’s self-healing intelligence.",
     "hero.btnModalities": "Explore Healing Modalities",
     "hero.btnAbout": "Meet Ansshu",
     "hero.hl1": "100% Non-Invasive & Natural",
@@ -48,6 +49,18 @@ const translations = {
     "modalities.title": "The Six Pillars of Natural Healing",
     "modalities.subtitle": "Ansshu brings deep mastery across complementary Eastern and vibrational modalities, carefully customized to your unique constitution so you can thrive without chronic dependence on medication.",
     "modalities.btnDetails": "View Details & Techniques",
+    "signature.tag": "Designed by Ansshu",
+    "signature.title": "Ansshu's Holistic Signature Treatments",
+    "signature.subtitle": "Personalized combinations of multiple modalities, thoughtfully selected to address your unique mind-body-energy needs.",
+    "signature.swarReiki.title": "Swar + Reiki Alignment",
+    "signature.swarReiki.desc": "Combines breath and energy rhythms with Reiki to calm the nervous system, clear energetic blocks, and restore inner balance.",
+    "signature.colourSeedNumerology.title": "Colour + Seed + Numerology",
+    "signature.colourSeedNumerology.desc": "Blends colour frequencies, sustained seed-point stimulation, and numerology insights into a focused personal wellness plan.",
+    "signature.mudraAcupressure.title": "Mudra + Acupressure Flow",
+    "signature.mudraAcupressure.desc": "Pairs self-healing hand gestures with targeted acupressure to support daily energy flow, vitality, and body awareness.",
+    "signature.custom.title": "Custom Holistic Combination",
+    "signature.custom.desc": "Ansshu selects and sequences the most supportive modalities for your current goals, creating a treatment pathway that evolves with you.",
+    "signature.cta": "Discuss Your Combination",
 
     // Modality 1: Reiki
     "modality.reiki.badge": "Grand Master Level",
@@ -56,6 +69,7 @@ const translations = {
     "modality.reiki.b1": "Deep relief from chronic anxiety & stress",
     "modality.reiki.b2": "Chakra cleansing & emotional release",
     "modality.reiki.b3": "Distance & in-person energy harmonization",
+    "modality.reiki.b4": "Swar Vigyan (breath and energy science)",
 
     // Modality 2: Numerology
     "modality.numerology.badge": "Vibrational Science",
@@ -64,6 +78,7 @@ const translations = {
     "modality.numerology.b1": "Personal year & life-path roadmap",
     "modality.numerology.b2": "Energetic compatibility & career alignment",
     "modality.numerology.b3": "Correction of vibrational name frequencies",
+    "modality.numerology.b4": "Mobile numerology for phone-number vibrations",
 
     // Modality 3: Acupressure
     "modality.acupressure.badge": "Meridian & Light",
@@ -72,6 +87,7 @@ const translations = {
     "modality.acupressure.b1": "Natural pain management (migraines, joints, back)",
     "modality.acupressure.b2": "Hormonal & digestive system rebalancing",
     "modality.acupressure.b3": "Non-invasive chromotherapy wave balancing",
+    "modality.acupressure.b4": "Seed and cluster applications for sustained point stimulation",
 
     // Modality 4: Auricular
     "modality.auricular.badge": "Micro-System Reflexology",
@@ -100,7 +116,7 @@ const translations = {
     // Medicine-Free Section
     "phil.tag": "Our Core Mission",
     "phil.title": "The Path to a Medicine-Free Life",
-    "phil.lead": "Modern medicine often treats diseases as isolated symptoms to be chemically managed. At Divine Medium, we believe the human body is an intelligent, self-repairing ecosystem when its energetic channels are cleared.",
+    "phil.lead": "Modern medicine often treats diseases as isolated symptoms to be chemically managed. At DivineMedium, we believe the human body is an intelligent, self-repairing ecosystem when its energetic channels are cleared.",
     "phil.s1.title": "Energy Root Diagnosis",
     "phil.s1.desc": "Using pendulum dowsing, numerological vibration, and chakra reading to locate where energy is congested.",
     "phil.s2.title": "Channel Clearance",
@@ -131,6 +147,12 @@ const translations = {
     "comm.yt.f2": "✦ Guided Energy Cleansing",
     "comm.yt.f3": "✦ Numerology Deep-Dives",
     "comm.yt.btn": "Subscribe on YouTube",
+    "comm.fb.badge": "Community & Updates",
+    "comm.fb.desc": "Healing posts, session announcements, and community stories — a place to stay in touch with Ansshu and the DivineMedium practice.",
+    "comm.fb.f1": "✦ Healing Posts & Stories",
+    "comm.fb.f2": "✦ Community Updates",
+    "comm.fb.f3": "✦ Session Announcements",
+    "comm.fb.btn": "Find on Facebook",
 
     // Contact
     "contact.tag": "Personalized Care",
@@ -141,7 +163,7 @@ const translations = {
     "contact.i2.title": "Integrative Approach",
     "contact.i2.desc": "Sessions combine multiple modalities tailored to your immediate needs",
     "contact.i3.title": "Direct Social Channels",
-    "contact.i3.desc": "Message Ansshu directly on Instagram or YouTube",
+    "contact.i3.desc": "Message Ansshu directly on Instagram, Facebook, or YouTube",
     "contact.i4.title": "WhatsApp Consultation",
     "contact.form.title": "Request a Consultation",
     "contact.form.sub": "Fill out your details below to send a consolidated booking message on WhatsApp.",
@@ -155,42 +177,44 @@ const translations = {
     "contact.form.submit": "Book Consultation via WhatsApp",
 
     // Options
-    "opt.general": "General Holistic Consultation (Recommended)",
-    "opt.reiki": "Reiki Energy Healing (Grand Master)",
-    "opt.numerology": "Numerology & Birth Chart Vibration",
-    "opt.acupressure": "Acupressure & Colour Therapy",
-    "opt.auricular": "Auricular Therapy (Ear Reflexology)",
-    "opt.mudra": "Mudra Coaching for Self-Healing",
-    "opt.pendulum": "Pendulum Dowsing & Chakra Analysis",
-    "opt.hypno": "Hypnotherapy & Mindset Coaching",
+    "opt.general": "General Consultation (Recommended) — ₹501",
+    "opt.reiki": "Reiki Energy Healing (Grand Master) — ₹801",
+    "opt.numerology": "Numerology & Birth Chart Vibration — ₹1,101",
+    "opt.acupressure": "Acupressure & Colour Therapy — ₹501",
+    "opt.auricular": "Auricular Therapy (Ear Reflexology) — ₹501",
+    "opt.mudra": "Mudra Coaching for Self-Healing — ₹201",
+    "opt.pendulum": "Pendulum Dowsing & Chakra Analysis — ₹501",
+    "opt.hypno": "Hypnotherapy & Mindset Coaching — ₹801",
+    "opt.holistic": "Holistic (Combination) — ₹1,500",
 
     // Footer
     "footer.desc": "Holistic wellness, energy alignment, and natural non-invasive modalities to inspire and guide individuals toward living a medicine-free, vibrant life.",
     "footer.modalitiesHeading": "Modalities",
     "footer.navHeading": "Quick Navigation",
-    "footer.rights": "© 2026 Divine Medium by Ansshu Jaiswal. All rights reserved.",
+    "footer.rights": "© 2026 DivineMedium by Ansshu Jaiswal. All rights reserved.",
     "footer.disclaimer": "Disclaimer: Holistic energy healing, Mudras, and vibrational therapies complement your natural well-being. Always consult qualified healthcare practitioners for medical emergencies."
   },
 
   hi: {
     // Nav
     "nav.home": "होम",
-    "nav.about": "अंशु जी के बारे में",
+    "nav.about": "अंशू के बारे में",
     "nav.modalities": "उपचार पद्धतियां",
+    "nav.signature": "विशेष समग्र उपचार",
     "nav.medicineFree": "दवा-मुक्त जीवन",
     "nav.community": "वीडियो व सोशल",
     "nav.contact": "संपर्क करें",
     "nav.bookConsultation": "परामर्श बुक करें",
-    "nav.byline": "द्वारा अंशु जायसवाल",
+    "nav.byline": "द्वारा अंशू जैसवाल",
     "theme.toggle": "लाइट या डार्क थीम बदलें",
     "lang.toggle": "Switch to English",
 
     // Hero
     "hero.badge": "समग्र स्वास्थ्य एवं मन-शरीर संतुलन",
     "hero.title": "प्राकृतिक संतुलन पुनः पाएं।<br /><span class=\"gradient-text\">दवा-मुक्त जीवन जिएं।</span>",
-    "hero.description": "<strong>डिवाइन मीडियम</strong> में आपका स्वागत है। <strong>अंशु जायसवाल</strong> — रेकी ग्रैंडमास्टर, प्रमाणित हिप्नोथेरेपिस्ट एवं समग्र कल्याण कोच — के मार्गदर्शन में, हम शरीर की सूक्ष्म ऊर्जा को संतुलित कर प्राकृतिक आत्म-उपचार शक्ति को जागृत करते हैं।",
+    "hero.description": "<strong>DivineMedium</strong> में आपका स्वागत है। <strong>अंशू जैसवाल</strong> — रेकी ग्रैंडमास्टर, प्रमाणित हिप्नोथेरेपिस्ट एवं समग्र कल्याण कोच — के मार्गदर्शन में, हम शरीर की सूक्ष्म ऊर्जा को संतुलित कर प्राकृतिक आत्म-उपचार शक्ति को जागृत करते हैं।",
     "hero.btnModalities": "उपचार पद्धतियां देखें",
-    "hero.btnAbout": "अंशु जी से मिलें",
+    "hero.btnAbout": "अंशू से मिलें",
     "hero.hl1": "100% प्राकृतिक एवं अहिंसक",
     "hero.hl2": "प्राचीन प्राच्य ज्ञान एवं आधुनिक विज्ञान",
     "hero.hl3": "मन, शरीर और आत्मा का संतुलन",
@@ -198,24 +222,36 @@ const translations = {
     // About
     "about.tag": "चिकित्सक परिचय",
     "about.title": "आंतरिक संतुलन एवं दीर्घकालिक आरोग्य की ओर मार्गदर्शन",
-    "about.lead": "<strong>अंशु जायसवाल</strong> एक समग्र स्वास्थ्य चिकित्सक, रेकी ग्रैंडमास्टर और प्रमाणित हिप्नोथेरेपिस्ट हैं, जो व्यक्तियों को मानसिक, भावनात्मक और शारीरिक संतुलन की ओर ले जाने के लिए समर्पित हैं।",
+    "about.lead": "<strong>अंशू जैसवाल</strong> एक समग्र स्वास्थ्य चिकित्सक, रेकी ग्रैंडमास्टर और प्रमाणित हिप्नोथेरेपिस्ट हैं, जो व्यक्तियों को मानसिक, भावनात्मक और शारीरिक संतुलन की ओर ले जाने के लिए समर्पित हैं।",
     "about.p1": "पूर्वी उपचार परंपराओं और आधुनिक चिकित्सीय तकनीकों के समन्वय से, वे मुद्रा विज्ञान, एक्यूप्रेशर और रंग चिकित्सा (कलर थेरेपी) के माध्यम से ऊर्जा प्रवाह को सुगम बनाती हैं।",
-    "about.p2": "एक सशक्त लाइफ कोच के रूप में, अंशु मन-शरीर संतुलन के साथ व्यक्तिगत विकास को जोड़ती हैं, जिससे स्थायी उपचार, तनाव मुक्ति और जीवन में सकारात्मक रूपांतरण संभव होता है।",
+    "about.p2": "एक सशक्त लाइफ कोच के रूप में, अंशू मन-शरीर संतुलन के साथ व्यक्तिगत विकास को जोड़ती हैं, जिससे स्थायी उपचार, तनाव मुक्ति और जीवन में सकारात्मक रूपांतरण संभव होता है।",
     "about.cert": "रेकी ग्रैंडमास्टर एवं हिप्नोथेरेपिस्ट",
-    "about.founder": "द्वारा अंशु जायसवाल • समग्र स्वास्थ्य",
+    "about.founder": "द्वारा अंशू जैसवाल • समग्र स्वास्थ्य",
     "about.pillar1.title": "जड़ से उपचार (Root-Cause Healing)",
     "about.pillar1.desc": "केवल लक्षणों को दबाने के बजाय रोग के अंतर्निहित ऊर्जा एवं भावनात्मक कारणों का समाधान।",
     "about.pillar2.title": "तरंगीय संतुलन (Vibrational Balance)",
     "about.pillar2.desc": "प्रकाश, ध्वनि, अंक और जैविक मेरिडियन के माध्यम से कोशिकीय स्तर पर संतुलन।",
     "about.pillar3.title": "आत्म-सशक्तिकरण (Self-Empowerment)",
     "about.pillar3.desc": "दैनिक मुद्राओं और सरल तकनीकों द्वारा आपको जीवनभर के लिए आत्मनिर्भर बनाना।",
-    "about.connect": "अंशु जी से जुड़ें:",
+    "about.connect": "अंशू से जुड़ें:",
 
     // Modalities Section
     "modalities.tag": "विशेषज्ञता एवं प्रमाणन",
     "modalities.title": "प्राकृतिक उपचार के छह प्रमुख स्तंभ",
-    "modalities.subtitle": "अंशु जी की विभिन्न प्राचीन एवं ऊर्जा उपचार पद्धतियों में गहरी विशेषज्ञता है, जो आपके शरीर की प्रकृति के अनुसार अनुकूलित की जाती हैं ताकि आप बिना दवाइयों के स्वस्थ रह सकें।",
+    "modalities.subtitle": "अंशू की विभिन्न प्राचीन एवं ऊर्जा उपचार पद्धतियों में गहरी विशेषज्ञता है, जो आपके शरीर की प्रकृति के अनुसार अनुकूलित की जाती हैं ताकि आप बिना दवाइयों के स्वस्थ रह सकें।",
     "modalities.btnDetails": "विस्तार व तकनीकें देखें",
+    "signature.tag": "अंशू द्वारा विशेष रूप से निर्मित",
+    "signature.title": "अंशू के विशेष समग्र उपचार",
+    "signature.subtitle": "आपके मन, शरीर और ऊर्जा की विशिष्ट आवश्यकताओं के अनुसार अनेक उपचार पद्धतियों का व्यक्तिगत संयोजन।",
+    "signature.swarReiki.title": "स्वर + रेकी संतुलन",
+    "signature.swarReiki.desc": "श्वास एवं ऊर्जा की लय को रेकी के साथ जोड़कर तंत्रिका तंत्र को शांत करना, ऊर्जा अवरोधों को दूर करना और आंतरिक संतुलन बहाल करना।",
+    "signature.colourSeedNumerology.title": "कलर + बीज + अंक ज्योतिष",
+    "signature.colourSeedNumerology.desc": "रंग तरंगों, लगातार बीज-बिंदु उत्तेजना और अंक ज्योतिष संबंधी समझ को एक व्यक्तिगत स्वास्थ्य योजना में संयोजित करना।",
+    "signature.mudraAcupressure.title": "मुद्रा + एक्यूप्रेशर प्रवाह",
+    "signature.mudraAcupressure.desc": "दैनिक ऊर्जा प्रवाह, जीवन शक्ति और शरीर की जागरूकता के लिए स्वयं-उपचार मुद्राओं को लक्षित एक्यूप्रेशर के साथ जोड़ना।",
+    "signature.custom.title": "व्यक्तिगत समग्र संयोजन",
+    "signature.custom.desc": "अंशू आपके वर्तमान लक्ष्यों के लिए सबसे उपयोगी पद्धतियों का चयन और क्रम तय करती हैं, जिससे आपके साथ विकसित होने वाली उपचार योजना बनती है।",
+    "signature.cta": "अपना संयोजन तय करें",
 
     // Modality 1: Reiki
     "modality.reiki.badge": "ग्रैंड मास्टर स्तर",
@@ -224,6 +260,7 @@ const translations = {
     "modality.reiki.b1": "गंभीर तनाव व चिंता से स्थायी राहत",
     "modality.reiki.b2": "चक्र शुद्धि एवं भावनात्मक विषाक्तता से मुक्ति",
     "modality.reiki.b3": "प्रत्यक्ष एवं दूरस्थ (Distance) ऊर्जा उपचार",
+    "modality.reiki.b4": "स्वर विज्ञान (श्वास एवं ऊर्जा विज्ञान)",
 
     // Modality 2: Numerology
     "modality.numerology.badge": "अंक तरंग विज्ञान",
@@ -232,6 +269,7 @@ const translations = {
     "modality.numerology.b1": "व्यक्तिगत वर्ष एवं जीवन पथ का मार्गदर्शक",
     "modality.numerology.b2": "ऊर्जात्मक अनुकूलता एवं करियर दिशा",
     "modality.numerology.b3": "नाम के अक्षरों का अनुकूल कंपन संशोधन",
+    "modality.numerology.b4": "मोबाइल नंबर के कंपन का अंक ज्योतिष",
 
     // Modality 3: Acupressure
     "modality.acupressure.badge": "मेरिडियन एवं प्रकाश",
@@ -240,6 +278,7 @@ const translations = {
     "modality.acupressure.b1": "माइग्रेन, जोड़ों और पीठ के दर्द से प्राकृतिक मुक्ति",
     "modality.acupressure.b2": "हार्मोनल और पाचन तंत्र का प्राकृतिक संतुलन",
     "modality.acupressure.b3": "हानिरहित रंग तरंगों द्वारा अंगों का शोधन",
+    "modality.acupressure.b4": "लगातार बिंदु उत्तेजना के लिए बीज एवं क्लस्टर का प्रयोग",
 
     // Modality 4: Auricular
     "modality.auricular.badge": "कर्ण माइक्रो-सिस्टम थेरेपी",
@@ -268,7 +307,7 @@ const translations = {
     // Medicine-Free Section
     "phil.tag": "हमारा मुख्य उद्देश्य",
     "phil.title": "दवा-मुक्त जीवन की ओर यात्रा",
-    "phil.lead": "आधुनिक चिकित्सा अक्सर रोगों को केवल रासायनिक दवाओं से दबाने का प्रयास करती है। डिवाइन मीडियम में हमारा विश्वास है कि यदि ऊर्जा मार्ग साफ हों, तो मानव शरीर स्वयं को ठीक करने में पूर्ण सक्षम है।",
+    "phil.lead": "आधुनिक चिकित्सा अक्सर रोगों को केवल रासायनिक दवाओं से दबाने का प्रयास करती है। DivineMedium में हमारा विश्वास है कि यदि ऊर्जा मार्ग साफ हों, तो मानव शरीर स्वयं को ठीक करने में पूर्ण सक्षम है।",
     "phil.s1.title": "ऊर्जा का मूल निदान",
     "phil.s1.desc": "पेंडुलम डाउजिंग, अंक ज्योतिष और चक्र विश्लेषण द्वारा ऊर्जा अवरोध के सटीक स्थान की पहचान।",
     "phil.s2.title": "ऊर्जा प्रवाह की शुद्धि",
@@ -285,8 +324,8 @@ const translations = {
 
     // Community / Social
     "comm.tag": "प्रतिदिन सीखें और जुड़ें",
-    "comm.title": "अंशु जी के साथ देखें, सीखें और स्वस्थ हों",
-    "comm.subtitle": "अंशु जी के आधिकारिक चैनलों पर दैनिक स्वास्थ्य सुझाव, त्वरित मुद्रा मार्गदर्शन और गहन उपचार सत्र देखें।",
+    "comm.title": "अंशू के साथ देखें, सीखें और स्वस्थ हों",
+    "comm.subtitle": "अंशू के आधिकारिक चैनलों पर दैनिक स्वास्थ्य सुझाव, त्वरित मुद्रा मार्गदर्शन और गहन उपचार सत्र देखें।",
     "comm.insta.badge": "दैनिक इंस्टाग्राम रील्स",
     "comm.insta.desc": "त्वरित एक्यूप्रेशर बिंदु, सिरदर्द व एसिडिटी के लिए हस्त मुद्राएं, कलर थेरेपी के रहस्य और सकारात्मक जीवन विचार।",
     "comm.insta.f1": "✦ सरल मुद्रा वीडियो ट्यूटोरियल",
@@ -299,17 +338,23 @@ const translations = {
     "comm.yt.f2": "✦ निर्देशित ऊर्जा शोधन",
     "comm.yt.f3": "✦ अंक ज्योतिष गहन अध्ययन",
     "comm.yt.btn": "यूट्यूब पर सब्सक्राइब करें",
+    "comm.fb.badge": "समुदाय और अपडेट",
+    "comm.fb.desc": "उपचार संबंधी पोस्ट, सत्र की सूचनाएं और समुदाय की कहानियां — अंशू और DivineMedium से जुड़े रहने का स्थान।",
+    "comm.fb.f1": "✦ उपचार पोस्ट और अनुभव",
+    "comm.fb.f2": "✦ समुदाय अपडेट",
+    "comm.fb.f3": "✦ सत्र की सूचनाएं",
+    "comm.fb.btn": "फेसबुक पर खोजें",
 
     // Contact
     "contact.tag": "व्यक्तिगत परामर्श",
     "contact.title": "आरोग्य की ओर अपना पहला कदम बढ़ाएं",
-    "contact.desc": "चाहे आप तनाव, अनिद्रा, शारीरिक दर्द या भावनात्मक उलझनों से जूझ रहे हों, अंशु जी आपके ऊर्जा स्वरूप के अनुसार व्यक्तिगत सत्र प्रदान करती हैं।",
+    "contact.desc": "चाहे आप तनाव, अनिद्रा, शारीरिक दर्द या भावनात्मक उलझनों से जूझ रहे हों, अंशू आपके ऊर्जा स्वरूप के अनुसार व्यक्तिगत सत्र प्रदान करती हैं।",
     "contact.i1.title": "सत्र प्रारूप एवं स्थान",
     "contact.i1.desc": "प्रत्यक्ष (In-person) एवं विश्वभर में ऑनलाइन दूरी सत्र (Zoom / WhatsApp)",
     "contact.i2.title": "समग्र दृष्टिकोण",
     "contact.i2.desc": "आपकी तात्कालिक आवश्यकता के अनुसार कई उपचार पद्धतियों का सुंदर समन्वय",
     "contact.i3.title": "सीधे संदेश भेजें",
-    "contact.i3.desc": "इंस्टाग्राम या यूट्यूब पर अंशु जी से सीधे संपर्क करें",
+    "contact.i3.desc": "इंस्टाग्राम, फेसबुक या यूट्यूब पर अंशू से सीधे संपर्क करें",
     "contact.i4.title": "व्हाट्सएप परामर्श",
     "contact.form.title": "परामर्श हेतु अनुरोध करें",
     "contact.form.sub": "नीचे अपना विवरण भरें और व्हाट्सएप पर समेकित परामर्श संदेश भेजें।",
@@ -323,20 +368,21 @@ const translations = {
     "contact.form.submit": "व्हाट्सएप पर परामर्श बुक करें",
 
     // Options
-    "opt.general": "सामान्य समग्र परामर्श (अनुशंसित)",
-    "opt.reiki": "रेकी ऊर्जा उपचार (ग्रैंड मास्टर)",
-    "opt.numerology": "अंक ज्योतिष एवं जन्म चक्र",
-    "opt.acupressure": "एक्यूप्रेशर एवं कलर थेरेपी",
-    "opt.auricular": "ऑरिक्युलर थेरेपी (कान रिफ्लेक्सोलॉजी)",
-    "opt.mudra": "मुद्रा हीलिंग कोचिंग",
-    "opt.pendulum": "पेंडुलम डाउजिंग एवं चक्र परीक्षण",
-    "opt.hypno": "हिप्नोथेरेपी एवं माइंडसेट कोचिंग",
+    "opt.general": "सामान्य परामर्श (अनुशंसित) — ₹501",
+    "opt.reiki": "रेकी ऊर्जा उपचार (ग्रैंड मास्टर) — ₹801",
+    "opt.numerology": "अंक ज्योतिष एवं जन्म चक्र — ₹1,101",
+    "opt.acupressure": "एक्यूप्रेशर एवं कलर थेरेपी — ₹501",
+    "opt.auricular": "ऑरिक्युलर थेरेपी (कान रिफ्लेक्सोलॉजी) — ₹501",
+    "opt.mudra": "मुद्रा हीलिंग कोचिंग — ₹201",
+    "opt.pendulum": "पेंडुलम डाउजिंग एवं चक्र परीक्षण — ₹501",
+    "opt.hypno": "हिप्नोथेरेपी एवं माइंडसेट कोचिंग — ₹801",
+    "opt.holistic": "समग्र (संयुक्त) — ₹1,500",
 
     // Footer
     "footer.desc": "समग्र कल्याण, ऊर्जा संतुलन और प्राकृतिक अहिंसक पद्धतियों के माध्यम से लोगों को दवा-मुक्त, ऊर्जावान जीवन जीने के लिए प्रेरित व मार्गदर्शित करना।",
     "footer.modalitiesHeading": "उपचार पद्धतियां",
     "footer.navHeading": "त्वरित लिंक",
-    "footer.rights": "© 2026 डिवाइन मीडियम द्वारा अंशु जायसवाल। सर्वाधिकार सुरक्षित।",
+    "footer.rights": "© 2026 DivineMedium द्वारा अंशू जैसवाल। सर्वाधिकार सुरक्षित।",
     "footer.disclaimer": "अस्वीकरण: समग्र ऊर्जा उपचार, मुद्राएं और प्राकृतिक चिकित्सा पद्धतियां आपके सामान्य स्वास्थ्य की पूरक हैं। गंभीर आपातकालीन चिकित्सा स्थितियों में हमेशा योग्य चिकित्सकों से परामर्श लें।"
   }
 };
@@ -352,6 +398,7 @@ const modalityDetailsI18n = {
         { label: "Grandmaster Transmission", desc: "Ansshu channels high-vibrational frequencies to dissolve energetic blockages that manifest as physical ailments." },
         { label: "Chakra Alignment", desc: "Harmonizes all seven primary chakras and auric layers, restoring the natural biological self-repair mechanism." },
         { label: "Distance & In-Person Healing", desc: "Energy transcends physical barriers; distance Reiki sessions allow clients globally to experience deep relaxation and relief." },
+        { label: "Swar Vigyan", desc: "Breath awareness and nostril-flow practices are used to understand and align subtle energy rhythms." },
         { label: "Medicine-Free Benefit", desc: "Soothes the sympathetic nervous system, drastically lowering cortisol and triggering natural restorative sleep without pills." }
       ],
       remedyTip: "Tip: During a Reiki session, clients frequently experience warm tingling sensations, emotional lightness, and a serene meditative state as cellular memory releases trapped trauma.",
@@ -367,6 +414,7 @@ const modalityDetailsI18n = {
         { label: "Life Path & Destiny Blueprint", desc: "Understand your soul lessons, karmic cycles, and peak prosperity windows to make confident decisions." },
         { label: "Name Correction Vibration", desc: "Harmonizing your name spelling to align with beneficial planetary numbers, eliminating subconscious friction." },
         { label: "Health & Organ Predispositions", desc: "Each core number corresponds to specific physical systems; identifying imbalances before they develop into chronic diseases." },
+        { label: "Mobile Numerology", desc: "Interpreting the vibrational pattern of a mobile number and how it may support communication, work, and personal alignment." },
         { label: "Medicine-Free Benefit", desc: "Aligning with your authentic soul vibration dissolves the deep psychological friction and stress that triggers psychosomatic illness." }
       ],
       remedyTip: "Tip: Discovering your Personal Year vibration helps you plan health resets, career transitions, and relationship healing at the most auspicious times.",
@@ -381,6 +429,7 @@ const modalityDetailsI18n = {
       highlights: [
         { label: "Meridian Activation", desc: "Activating reflex points along the energy channels on the hands, feet, and body to release stagnant Chi/Prana." },
         { label: "Color Therapy (Chromotherapy)", desc: "Applying specific visible light frequencies to correspond with organ meridians to regulate temperature, blood flow, and gland secretions." },
+        { label: "Seed & Cluster Applications", desc: "Using natural seeds and clustered applications on selected points for gentle, sustained stimulation between sessions." },
         { label: "Drug-Free Pain Relief", desc: "Effective relief for migraines, lower back pain, sciatica, digestive complaints (acidity, IBS), and hormonal imbalances." },
         { label: "Medicine-Free Benefit", desc: "Instead of synthetic painkillers that burden kidneys and liver, acupressure triggers endogenous endorphins and localized circulation." }
       ],
@@ -442,9 +491,10 @@ const modalityDetailsI18n = {
       tag: "ग्रैंड मास्टर प्रमाणित उपचार पद्धति",
       intro: "रेकी स्पर्श एवं दूरस्थ (Distance) ऊर्जा उपचार की एक जापानी पद्धति है, जो सार्वभौमिक प्राण ऊर्जा को सीधे शरीर की सूक्ष्म ऊर्जा प्रणाली और चक्रों में प्रवाहित करती है।",
       highlights: [
-        { label: "ग्रैंडमास्टर ऊर्जा प्रवाह", desc: "अंशु जी उच्च-तरंगीय ऊर्जा का संचार कर उन अवरोधों को समाप्त करती हैं जो शारीरिक रोगों के रूप में प्रकट होते हैं।" },
+        { label: "ग्रैंडमास्टर ऊर्जा प्रवाह", desc: "अंशू उच्च-तरंगीय ऊर्जा का संचार कर उन अवरोधों को समाप्त करती हैं जो शारीरिक रोगों के रूप में प्रकट होते हैं।" },
         { label: "सप्त चक्र संतुलन", desc: "सातों मुख्य चक्रों और आभामंडल की परतों को संतुलित कर शरीर की प्राकृतिक आत्म-चिकित्सा शक्ति को जगाना।" },
         { label: "दूरस्थ (Distance) एवं प्रत्यक्ष हीलिंग", desc: "ऊर्जा भौतिक दूरियों से परे काम करती है; देश-विदेश में स्थित लोग भी घर बैठे गहरा मानसिक व शारीरिक आराम पाते हैं।" },
+        { label: "स्वर विज्ञान", desc: "श्वास की जागरूकता और नासिका प्रवाह के अभ्यास से सूक्ष्म ऊर्जा की लय को समझकर संतुलित किया जाता है।" },
         { label: "दवा-मुक्त लाभ", desc: "तंत्रिका तंत्र को शांत कर तनाव हार्मोन कोर्टिसोल को कम करता है, जिससे बिना नींद की गोलियों के गहरी प्राकृतिक नींद आती है।" }
       ],
       remedyTip: "सुझाव: रेकी सत्र के दौरान व्यक्ति अक्सर सुखद गर्माहट, हल्कापन और गहन ध्यान की शांति अनुभव करता है, क्योंकि कोशिकाओं से पुराना तनाव मुक्त होता है।",
@@ -460,6 +510,7 @@ const modalityDetailsI18n = {
         { label: "जीवन पथ एवं भाग्य ब्लूप्रिंट", desc: "अपने कर्म चक्र, उन्नति के शुभ समय और आत्मिक लक्ष्यों को समझकर सही निर्णय लें।" },
         { label: "नाम की ऊर्जा सुधार", desc: "नाम की वर्तनी (Spelling) को अनुकूल ग्रहीय अंकों के साथ संतुलित कर आंतरिक संघर्ष को दूर करना।" },
         { label: "स्वास्थ्य एवं अंग प्रवृत्तियां", desc: "प्रत्येक मूलांक विशिष्ट अंगों से जुड़ा है; रोग गंभीर होने से पूर्व ही असंतुलन की पहचान कर सुधार।" },
+        { label: "मोबाइल अंक ज्योतिष", desc: "मोबाइल नंबर के कंपन और उसके संचार, कार्य एवं व्यक्तिगत ऊर्जा पर संभावित प्रभाव का विश्लेषण।" },
         { label: "दवा-मुक्त लाभ", desc: "जब आपका जीवन आपकी मूल आत्मा-तरंग के साथ संरेखित होता है, तो मानसिक तनाव और मनोदैहिक बीमारियां स्वतः समाप्त हो जाती हैं।" }
       ],
       remedyTip: "सुझाव: अपने व्यक्तिगत वर्ष (Personal Year) के कंपन को जानकर स्वास्थ्य सुधार, करियर परिवर्तन और संबंधों में शांति के लिए सबसे अनुकूल समय चुन सकते हैं।",
@@ -474,6 +525,7 @@ const modalityDetailsI18n = {
       highlights: [
         { label: "मेरिडियन बिंदुओं का शोधन", desc: "हाथों, पैरों और शरीर पर स्थित ऊर्जा बिंदुओं को सक्रिय कर रुकी हुई प्राण शक्ति को गतिशील करना।" },
         { label: "कलर थेरेपी (Chromotherapy)", desc: "विशिष्ट रंगों के प्रकाश और तरंगों से अंगों के तापमान, रक्त संचार और ग्रंथियों के स्राव को संतुलित करना।" },
+        { label: "बीज एवं क्लस्टर प्रयोग", desc: "सत्रों के बीच चुने हुए बिंदुओं पर सौम्य और लगातार उत्तेजना के लिए प्राकृतिक बीज एवं क्लस्टर का प्रयोग।" },
         { label: "बिना दवा दर्द निवारण", desc: "माइग्रेन, सर्वाइकल, कमर दर्द, साइटिका, एसिडिटी, कब्ज और हार्मोनल समस्याओं में अत्यंत प्रभावशाली।" },
         { label: "दवा-मुक्त लाभ", desc: "दर्द निवारक गोलियों के बजाय, एक्यूप्रेशर शरीर के अपने प्राकृतिक एंडोर्फिन और रोग प्रतिरोधक तंत्र को उत्तेजित करता है।" }
       ],
