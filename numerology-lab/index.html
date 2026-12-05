@@ -40,7 +40,28 @@
         </div>
         <div class="numerology-lab-content" id="numerology-lab-content" hidden>
           <div class="numerology-lab-toolbar"><h3 data-i18n="numerology.lab.welcome">Welcome to the Numerology Lab</h3><button class="btn btn-outline" id="numerology-logout" type="button" data-i18n="numerology.lab.logout">Sign out</button></div>
-          <a class="loshu-entry-card" href="../loshu-grid/"><span>01</span><div><h3 data-i18n="numerology.lab.loshu">Lo Shu Grid Calculator</h3><p data-i18n="numerology.lab.loshuIntro">Choose a calculation level. The calculation inputs and rules will be connected here once you share the Lo Shu method.</p></div><b>→</b></a>
+          <h3 class="lab-subsection-title" data-i18n="numerology.lab.coreCalculators">Core Numerology Calculators</h3>
+          <article class="unified-calculator-card">
+            <div class="unified-calculator-header"><div><h3 data-i18n="numerology.lab.coreCalculators">Core Numerology Calculators</h3><p>Root Number · Life-Path Number · KUA Number</p></div></div>
+            <form id="unified-numerology-form" class="unified-numerology-form">
+              <div><label for="unified-birth-date" data-i18n="numerology.lab.lifePathInput">Full date of birth</label><input id="unified-birth-date" type="date" required /></div>
+              <div><label for="unified-gender" data-i18n="numerology.lab.kuaGender">Sex at birth</label><select id="unified-gender" required><option value="" selected disabled>Select</option><option value="male" data-i18n="numerology.lab.male">Male</option><option value="female" data-i18n="numerology.lab.female">Female</option></select></div>
+              <button class="btn btn-primary" type="submit">Calculate All Three</button>
+              <p class="unified-calculator-error" id="unified-calculator-error">Please enter a valid date and select sex at birth.</p>
+            </form>
+            <div class="unified-results" id="unified-results" hidden>
+              <div><span>Root Number</span><strong id="unified-root-value"></strong></div>
+              <div><span>Life-Path Number</span><strong id="unified-life-path-value"></strong></div>
+              <div><span>KUA Number</span><strong id="unified-kua-value"></strong></div>
+            </div>
+          </article>
+          <div class="numerology-definitions">
+            <p><strong data-i18n="numerology.lab.rootInfoTitle">What is a Root Number?</strong> <span data-i18n="numerology.lab.rootInfo">In numerology, the total number of the date of birth is called the Root Number. It is based only on the day you were born and ranges from 1 to 9.</span></p>
+            <p><strong data-i18n="numerology.lab.lifePathInfoTitle">What is a Life-Path Number?</strong> <span data-i18n="numerology.lab.lifePathInfo">The Life-Path Number is calculated from your full date of birth. It is one of the most influential numbers in a numerology chart and is used to describe character, strengths, weaknesses, talents, ambitions, and the tone of life experiences.</span></p>
+            <p><strong data-i18n="numerology.lab.kuaInfoTitle">What is a KUA Number?</strong> <span data-i18n="numerology.lab.kuaInfo">The KUA Number is calculated from the lunar birth year and sex at birth. Births before February 4 are treated as belonging to the previous Chinese-calendar year.</span></p>
+          </div>
+          <h3 class="lab-subsection-title" data-i18n="numerology.lab.loshu">Lo Shu Grid Calculator</h3>
+          <a class="loshu-entry-card" href="../loshu-grid/"><div><h3 data-i18n="numerology.lab.loshu">Lo Shu Grid Calculator</h3><p data-i18n="numerology.lab.loshuIntro">Choose a calculation level. The calculation inputs and rules will be connected here once you share the Lo Shu method.</p></div><b>→</b></a>
         </div>
       </div>
     </section>

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lo Shu Grid | Numerology Lab</title>
-  <link rel="stylesheet" href="../styles.css?v=4" />
+  <link rel="stylesheet" href="../styles.css?v=5" />
   <script src="../translations.js?v=4"></script>
 </head>
 <body class="standalone-page">
@@ -19,11 +19,18 @@
       <div class="container">
         <div class="section-header text-center"><div class="section-tag" data-i18n="numerology.lab.loshu">Lo Shu Grid Calculator</div><h1 class="section-title" data-i18n="numerology.lab.loshu">Lo Shu Grid Calculator</h1><p class="section-subtitle" data-i18n="numerology.lab.loshuIntro">Choose a calculation level. The calculation inputs and rules will be connected here once you share the Lo Shu method.</p></div>
         <div class="numerology-lab-content loshu-page-content">
-          <div class="numerology-lab-toolbar"><h3>Lo Shu Grid Levels</h3><a class="btn btn-outline" href="../numerology-lab/">← Numerology Lab</a></div>
-          <div class="loshu-level-grid">
-            <article class="loshu-level-card"><span>01</span><h4 data-i18n="numerology.lab.level1">Level 1</h4><p data-i18n="numerology.lab.level1Desc">Basic Lo Shu Grid calculation placeholder</p></article>
-            <article class="loshu-level-card"><span>02</span><h4 data-i18n="numerology.lab.level2">Level 2</h4><p data-i18n="numerology.lab.level2Desc">Intermediate Lo Shu Grid calculation placeholder</p></article>
-            <article class="loshu-level-card"><span>03</span><h4 data-i18n="numerology.lab.level3">Level 3</h4><p data-i18n="numerology.lab.level3Desc">Advanced Lo Shu Grid calculation placeholder</p></article>
+          <div class="numerology-lab-toolbar"><h3>Lo Shu Grid Levels</h3></div>
+          <form id="loshu-calculator-form" class="loshu-calculator-form">
+            <div><label for="loshu-birth-date" data-i18n="numerology.lab.loshuDate">Full date of birth</label><input id="loshu-birth-date" type="date" required /></div>
+            <div><label for="loshu-gender" data-i18n="numerology.lab.loshuGender">Sex at birth</label><select id="loshu-gender"><option value="" selected>Select</option><option value="male" data-i18n="numerology.lab.male">Male</option><option value="female" data-i18n="numerology.lab.female">Female</option></select></div>
+            <button class="btn btn-primary" type="submit" data-i18n="numerology.lab.loshuCalculate">Generate Lo Shu Grids</button>
+            <p class="loshu-error" id="loshu-error" data-i18n="numerology.lab.loshuInvalid">Please enter a valid date and select sex at birth to generate the grids.</p>
+          </form>
+          <p class="loshu-note" data-i18n="numerology.lab.loshuNote">Zeroes are not placed in the grid. Repeated digits are shown together, following the supplied examples.</p>
+          <div class="loshu-results" id="loshu-results" hidden>
+            <section class="loshu-result-section"><h3 data-i18n="numerology.lab.loshuLevel1">Level 1</h3><div class="loshu-grid" id="loshu-grid-level-1"></div></section>
+            <section class="loshu-result-section"><h3 data-i18n="numerology.lab.loshuLevel2">Level 2</h3><div class="loshu-grid" id="loshu-grid-level-2"></div></section>
+            <section class="loshu-result-section"><h3 data-i18n="numerology.lab.loshuLevel3">Level 3</h3><div class="loshu-grid" id="loshu-grid-level-3"></div></section>
           </div>
         </div>
       </div>

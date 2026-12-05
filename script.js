@@ -342,6 +342,182 @@ function initNumerologyLab() {
   });
 }
 
+function initRootNumberCalculator() {
+  const form = document.getElementById("root-number-form");
+  const input = document.getElementById("root-birth-day");
+  const result = document.getElementById("root-number-result");
+  const value = document.getElementById("root-number-value");
+  const error = document.getElementById("root-number-error");
+  if (!form || !input || !result || !value || !error) return;
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const day = Number(input.value);
+    if (!Number.isInteger(day) || day < 1 || day > 31) {
+      error.classList.add("visible");
+      result.classList.remove("visible");
+      return;
+    }
+    let root = day;
+    while (root > 9) root = String(root).split("").reduce((sum, digit) => sum + Number(digit), 0);
+    value.textContent = root;
+    error.classList.remove("visible");
+    result.classList.add("visible");
+  });
+}
+
+function initLifePathCalculator() {
+  const form = document.getElementById("life-path-form");
+  const input = document.getElementById("life-path-birth-date");
+  const result = document.getElementById("life-path-result");
+  const value = document.getElementById("life-path-value");
+  const error = document.getElementById("life-path-error");
+  if (!form || !input || !result || !value || !error) return;
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const digits = input.value.replace(/\D/g, "");
+    if (digits.length !== 8) {
+      error.classList.add("visible");
+      result.classList.remove("visible");
+      return;
+    }
+    const sum = digits.split("").reduce((total, digit) => total + Number(digit), 0);
+    let reduced = sum;
+    while (reduced > 9) reduced = String(reduced).split("").reduce((total, digit) => total + Number(digit), 0);
+    value.textContent = sum > 9 ? `${sum}/${reduced}` : String(reduced);
+    error.classList.remove("visible");
+    result.classList.add("visible");
+  });
+}
+
+function initKuaCalculator() {
+  const form = document.getElementById("kua-form");
+  const input = document.getElementById("kua-birth-date");
+  const gender = document.getElementById("kua-gender");
+  const result = document.getElementById("kua-result");
+  const value = document.getElementById("kua-value");
+  const error = document.getElementById("kua-error");
+  if (!form || !input || !gender || !result || !value || !error) return;
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const parts = input.value.split("-").map(Number);
+    const [year, month, day] = parts;
+    if (!year || !month || !day || !gender.value) {
+      error.classList.add("visible");
+      result.classList.remove("visible");
+      return;
+    }
+    const adjustedYear = month < 2 || (month === 2 && day < 4) ? year - 1 : year;
+    const yearSum = String(adjustedYear).split("").reduce((total, digit) => total + Number(digit), 0);
+    let reducedYear = yearSum;
+    while (reducedYear > 9) reducedYear = String(reducedYear).split("").reduce((total, digit) => total + Number(digit), 0);
+    let kua = gender.value === "male" ? 11 - reducedYear : reducedYear + 4;
+    while (kua > 9) kua = String(kua).split("").reduce((total, digit) => total + Number(digit), 0);
+    if (kua === 5) kua = gender.value === "male" ? 2 : 8;
+    value.textContent = kua;
+    error.classList.remove("visible");
+    result.classList.add("visible");
+  });
+}
+
+function initUnifiedNumerologyCalculator() {
+  const form = document.getElementById("unified-numerology-form");
+  const input = document.getElementById("unified-birth-date");
+  const gender = document.getElementById("unified-gender");
+  const results = document.getElementById("unified-results");
+  const error = document.getElementById("unified-calculator-error");
+  if (!form || !input || !gender || !results || !error) return;
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const parts = input.value.split("-").map(Number);
+    const [year, month, day] = parts;
+    if (!year || !month || !day || !gender.value) {
+      error.classList.add("visible");
+      results.hidden = true;
+      return;
+    }
+
+    let root = day;
+    while (root > 9) root = String(root).split("").reduce((sum, digit) => sum + Number(digit), 0);
+
+    const dateDigits = input.value.replace(/\D/g, "");
+    const lifePathSum = dateDigits.split("").reduce((sum, digit) => sum + Number(digit), 0);
+    let lifePathReduced = lifePathSum;
+    while (lifePathReduced > 9) lifePathReduced = String(lifePathReduced).split("").reduce((sum, digit) => sum + Number(digit), 0);
+
+    const adjustedYear = month < 2 || (month === 2 && day < 4) ? year - 1 : year;
+    const yearSum = String(adjustedYear).split("").reduce((sum, digit) => sum + Number(digit), 0);
+    let reducedYear = yearSum;
+    while (reducedYear > 9) reducedYear = String(reducedYear).split("").reduce((sum, digit) => sum + Number(digit), 0);
+    let kua = gender.value === "male" ? 11 - reducedYear : reducedYear + 4;
+    while (kua > 9) kua = String(kua).split("").reduce((sum, digit) => sum + Number(digit), 0);
+    if (kua === 5) kua = gender.value === "male" ? 2 : 8;
+
+    document.getElementById("unified-root-value").textContent = root;
+    document.getElementById("unified-life-path-value").textContent = lifePathSum > 9 ? `${lifePathSum}/${lifePathReduced}` : lifePathReduced;
+    document.getElementById("unified-kua-value").textContent = kua;
+    error.classList.remove("visible");
+    results.hidden = false;
+  });
+}
+
+function initLoShuCalculator() {
+  const form = document.getElementById("loshu-calculator-form");
+  const dateInput = document.getElementById("loshu-birth-date");
+  const genderInput = document.getElementById("loshu-gender");
+  const results = document.getElementById("loshu-results");
+  const error = document.getElementById("loshu-error");
+  if (!form || !dateInput || !genderInput || !results || !error) return;
+
+  const reduceNumber = (number) => {
+    let value = number;
+    while (value > 9) value = String(value).split("").reduce((sum, digit) => sum + Number(digit), 0);
+    return value;
+  };
+
+  const getKua = (year, month, day, gender) => {
+    const adjustedYear = month < 2 || (month === 2 && day < 4) ? year - 1 : year;
+    const yearSum = String(adjustedYear).split("").reduce((sum, digit) => sum + Number(digit), 0);
+    const reducedYear = reduceNumber(yearSum);
+    let kua = gender === "male" ? 11 - reducedYear : reducedYear + 4;
+    kua = reduceNumber(kua);
+    return kua === 5 ? (gender === "male" ? 2 : 8) : kua;
+  };
+
+  const renderGrid = (targetId, counts) => {
+    const target = document.getElementById(targetId);
+    const order = [4, 9, 2, 3, 5, 7, 8, 1, 6];
+    target.innerHTML = order.map((digit) => `<div class="loshu-cell">${counts[digit] ? String(digit).repeat(counts[digit]) : ""}</div>`).join("");
+  };
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const parts = dateInput.value.split("-").map(Number);
+    const [year, month, day] = parts;
+    if (!year || !month || !day || !genderInput.value) {
+      error.classList.add("visible");
+      results.hidden = true;
+      return;
+    }
+    const dateDigits = dateInput.value.replace(/\D/g, "").split("").map(Number).filter(Boolean);
+    const baseCounts = Object.fromEntries(Array.from({ length: 10 }, (_, digit) => [digit, 0]));
+    dateDigits.forEach((digit) => { baseCounts[digit] += 1; });
+    const level2 = { ...baseCounts };
+    const root = reduceNumber(day);
+    const lifeSum = dateDigits.reduce((sum, digit) => sum + digit, 0);
+    const lifePath = reduceNumber(lifeSum);
+    if (![1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 30].includes(day)) level2[root] += 1;
+    level2[lifePath] += 1;
+    const level3 = { ...level2 };
+    level3[getKua(year, month, day, genderInput.value)] += 1;
+    renderGrid("loshu-grid-level-1", baseCounts);
+    renderGrid("loshu-grid-level-2", level2);
+    renderGrid("loshu-grid-level-3", level3);
+    error.classList.remove("visible");
+    results.hidden = false;
+  });
+}
+
 // DOM Initializer & Scroll Listeners
 // ==========================================================================
 document.addEventListener("DOMContentLoaded", () => {
@@ -349,6 +525,11 @@ document.addEventListener("DOMContentLoaded", () => {
   initTheme();
   setLanguage(currentLang);
   initNumerologyLab();
+  initRootNumberCalculator();
+  initLifePathCalculator();
+  initKuaCalculator();
+  initUnifiedNumerologyCalculator();
+  initLoShuCalculator();
 
   const header = document.getElementById("header");
   const navMenu = document.getElementById("nav-menu");
