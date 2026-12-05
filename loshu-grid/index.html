@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lo Shu Grid | Numerology Lab</title>
+  <link rel="stylesheet" href="../styles.css?v=4" />
+  <script src="../translations.js?v=4"></script>
+</head>
+<body class="standalone-page">
+  <header class="site-header standalone-header">
+    <div class="nav-container">
+      <a href="../home/" class="brand-logo" aria-label="Back to DivineMedium home"><div class="logo-symbol"><img src="../assets/logo.jpg" alt="DivineMedium logo" class="brand-logo-img" /></div><div class="brand-text"><span class="brand-name">DivineMedium</span><span class="brand-byline">by Ansshu Jaiswal</span></div></a>
+    </div>
+  </header>
+  <main class="standalone-main">
+    <nav class="standalone-crumbs" aria-label="Page path"><a href="../home/">Home</a><span>›</span><a href="../numerology-lab/">Numerology Lab</a><span>›</span><strong>Lo Shu Grid</strong></nav>
+    <section class="numerology-lab-section">
+      <div class="container">
+        <div class="section-header text-center"><div class="section-tag" data-i18n="numerology.lab.loshu">Lo Shu Grid Calculator</div><h1 class="section-title" data-i18n="numerology.lab.loshu">Lo Shu Grid Calculator</h1><p class="section-subtitle" data-i18n="numerology.lab.loshuIntro">Choose a calculation level. The calculation inputs and rules will be connected here once you share the Lo Shu method.</p></div>
+        <div class="numerology-lab-content loshu-page-content">
+          <div class="numerology-lab-toolbar"><h3>Lo Shu Grid Levels</h3><a class="btn btn-outline" href="../numerology-lab/">← Numerology Lab</a></div>
+          <div class="loshu-level-grid">
+            <article class="loshu-level-card"><span>01</span><h4 data-i18n="numerology.lab.level1">Level 1</h4><p data-i18n="numerology.lab.level1Desc">Basic Lo Shu Grid calculation placeholder</p></article>
+            <article class="loshu-level-card"><span>02</span><h4 data-i18n="numerology.lab.level2">Level 2</h4><p data-i18n="numerology.lab.level2Desc">Intermediate Lo Shu Grid calculation placeholder</p></article>
+            <article class="loshu-level-card"><span>03</span><h4 data-i18n="numerology.lab.level3">Level 3</h4><p data-i18n="numerology.lab.level3Desc">Advanced Lo Shu Grid calculation placeholder</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script>
+    if (sessionStorage.getItem("divine_medium_numerology_access") !== "true") window.location.replace("../numerology-lab/");
+  </script>
+  <script src="../script.js?v=4"></script>
+</body>
+</html>

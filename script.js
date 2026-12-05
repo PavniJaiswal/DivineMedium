@@ -308,12 +308,47 @@ function handleFormSubmit(event) {
 }
 
 // ==========================================================================
+// Gated Numerology Lab (front-end demo gate)
+function setNumerologyLabAccess(isSignedIn) {
+  const authCard = document.getElementById("numerology-auth-card");
+  const labContent = document.getElementById("numerology-lab-content");
+  if (!authCard || !labContent) return;
+  authCard.hidden = isSignedIn;
+  labContent.hidden = !isSignedIn;
+}
+
+function initNumerologyLab() {
+  const loginForm = document.getElementById("numerology-login-form");
+  const logoutButton = document.getElementById("numerology-logout");
+  const error = document.getElementById("numerology-login-error");
+  if (!loginForm || !logoutButton) return;
+
+  setNumerologyLabAccess(sessionStorage.getItem("divine_medium_numerology_access") === "true");
+  loginForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const email = document.getElementById("numerology-email").value.trim().toLowerCase();
+    const password = document.getElementById("numerology-password").value;
+    if (email !== "test@divinemedium.com" || password !== "DivineTest123!") {
+      error.classList.add("visible");
+      return;
+    }
+    sessionStorage.setItem("divine_medium_numerology_access", "true");
+    error.classList.remove("visible");
+    setNumerologyLabAccess(true);
+  });
+  logoutButton.addEventListener("click", () => {
+    sessionStorage.removeItem("divine_medium_numerology_access");
+    setNumerologyLabAccess(false);
+  });
+}
+
 // DOM Initializer & Scroll Listeners
 // ==========================================================================
 document.addEventListener("DOMContentLoaded", () => {
   // Apply initial theme and language
   initTheme();
   setLanguage(currentLang);
+  initNumerologyLab();
 
   const header = document.getElementById("header");
   const navMenu = document.getElementById("nav-menu");

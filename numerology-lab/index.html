@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Numerology Lab | DivineMedium</title>
+  <link rel="stylesheet" href="../styles.css?v=4" />
+  <script src="../translations.js?v=4"></script>
+</head>
+<body class="standalone-page">
+  <header class="site-header standalone-header">
+    <div class="nav-container">
+      <a href="../home/" class="brand-logo" aria-label="Back to DivineMedium home">
+        <div class="logo-symbol"><img src="../assets/logo.jpg" alt="DivineMedium logo" class="brand-logo-img" /></div>
+        <div class="brand-text"><span class="brand-name">DivineMedium</span><span class="brand-byline">by Ansshu Jaiswal</span></div>
+      </a>
+    </div>
+  </header>
+
+  <main class="standalone-main">
+    <nav class="standalone-crumbs" aria-label="Page path"><a href="../home/">Home</a><span>›</span><strong>Numerology Lab</strong></nav>
+    <section class="numerology-lab-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-tag" data-i18n="numerology.lab.tag">Private Numerology Workspace</div>
+          <h1 class="section-title" data-i18n="numerology.lab.title">Numerology Lab</h1>
+          <p class="section-subtitle" data-i18n="numerology.lab.subtitle">A gated workspace for Ansshu's guided numerology calculators. Lo Shu Grid calculations will be added after the calculation rules are finalized.</p>
+        </div>
+        <div class="numerology-auth-card" id="numerology-auth-card">
+          <h3 data-i18n="numerology.lab.signin">Sign in to continue</h3>
+          <form id="numerology-login-form">
+            <label for="numerology-email" data-i18n="numerology.lab.email">Test email</label>
+            <input id="numerology-email" type="email" autocomplete="username" required placeholder="test@divinemedium.com" />
+            <label for="numerology-password" data-i18n="numerology.lab.password">Test password</label>
+            <input id="numerology-password" type="password" autocomplete="current-password" required placeholder="DivineTest123!" />
+            <button class="btn btn-primary" type="submit" data-i18n="numerology.lab.submit">Sign in</button>
+            <p class="numerology-demo-credentials" data-i18n="numerology.lab.demo">Test access: test@divinemedium.com / DivineTest123!</p>
+            <p class="numerology-login-error" id="numerology-login-error" data-i18n="numerology.lab.error">Incorrect test credentials. Please try again.</p>
+          </form>
+        </div>
+        <div class="numerology-lab-content" id="numerology-lab-content" hidden>
+          <div class="numerology-lab-toolbar"><h3 data-i18n="numerology.lab.welcome">Welcome to the Numerology Lab</h3><button class="btn btn-outline" id="numerology-logout" type="button" data-i18n="numerology.lab.logout">Sign out</button></div>
+          <a class="loshu-entry-card" href="../loshu-grid/"><span>01</span><div><h3 data-i18n="numerology.lab.loshu">Lo Shu Grid Calculator</h3><p data-i18n="numerology.lab.loshuIntro">Choose a calculation level. The calculation inputs and rules will be connected here once you share the Lo Shu method.</p></div><b>→</b></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="../script.js?v=4"></script>
+</body>
+</html>
