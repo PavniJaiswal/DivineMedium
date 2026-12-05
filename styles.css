@@ -152,49 +152,6 @@ body {
   transition: var(--transition-theme);
 }
 
-/* --------------------------------------------------------------------------
-   Devanagari (Hindi) Language Specific Alignment & Typography Rules
-   -------------------------------------------------------------------------- */
-html[lang="hi"] {
-  --font-heading: 'Noto Serif Devanagari', 'Rozha One', serif;
-  --font-body: 'Mukta', 'Yantramanav', -apple-system, sans-serif;
-  line-height: 1.75;
-}
-
-html[lang="hi"] h1,
-html[lang="hi"] h2,
-html[lang="hi"] h3,
-html[lang="hi"] h4,
-html[lang="hi"] .section-title,
-html[lang="hi"] .brand-name,
-html[lang="hi"] .hero-title,
-html[lang="hi"] .quote-text {
-  letter-spacing: normal !important;
-  line-height: 1.35;
-}
-
-html[lang="hi"] .card-title {
-  letter-spacing: normal !important;
-  line-height: 1.35;
-  min-height: 3.4rem;
-}
-
-html[lang="hi"] .section-tag,
-html[lang="hi"] .card-badge,
-html[lang="hi"] .brand-byline,
-html[lang="hi"] label,
-html[lang="hi"] .stat-label,
-html[lang="hi"] .nav-link,
-html[lang="hi"] .btn,
-html[lang="hi"] .hero-badge {
-  letter-spacing: 0.01em !important;
-  text-transform: none !important;
-}
-
-html[lang="hi"] .card-summary {
-  line-height: 1.72;
-}
-
 /* Background Ambient Glow */
 .glow-orb {
   position: fixed;
@@ -2096,6 +2053,95 @@ textarea {
 .loshu-level-card h4 { margin: 10px 0 8px; }
 .loshu-level-card p { margin: 0; color: var(--color-text-muted); line-height: 1.5; font-size: 0.9rem; }
 .numerology-lab-link { margin-top: 12px; display: inline-flex; }
+
+.mudra-course-section { padding: 90px 0; background: linear-gradient(180deg, transparent, rgba(93, 185, 150, 0.09), transparent); }
+.mudra-intro-card { display: grid; grid-template-columns: 76px 1fr; gap: 24px; max-width: 860px; margin: 0 auto; padding: 36px; border: 1px solid var(--color-border); border-radius: var(--radius-lg); background: var(--color-bg-card); box-shadow: var(--box-shadow-card); }
+.mudra-intro-mark { display: flex; align-items: center; justify-content: center; width: 64px; height: 64px; border-radius: 50%; background: var(--badge-green-bg); color: var(--color-accent-sage); font-size: 2rem; }
+.mudra-intro-card h2 { margin: 0 0 10px; }
+.mudra-intro-card p, .auth-supporting-text { color: var(--color-text-muted); line-height: 1.7; }
+.mudra-course-highlights { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.mudra-course-highlights span { padding: 8px 12px; border: 1px solid var(--badge-green-border); border-radius: 999px; color: var(--badge-green-text); background: var(--badge-green-bg); font-size: .85rem; }
+.mudra-course-cta { max-width: 860px; margin: 34px auto; text-align: center; }
+.mudra-course-cta p { margin-bottom: 14px; color: var(--color-text-muted); }
+.mudra-auth-card { scroll-margin-top: 100px; }
+.mudra-auth-card .auth-supporting-text { margin: -2px 0 18px; }
+.mudra-course-content .auth-supporting-text { margin: 0; }
+.mudra-curriculum-wrap { max-width: 1000px; margin: 44px auto 0; }
+.mudra-curriculum-wrap h2 { margin: 0 0 16px; font-size: clamp(1.5rem, 2.5vw, 2rem); }
+.mudra-curriculum-scroll { overflow-x: auto; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-bg-card); box-shadow: var(--box-shadow-card); }
+.mudra-curriculum { width: 100%; min-width: 780px; border-collapse: separate; border-spacing: 0; }
+.mudra-curriculum th, .mudra-curriculum td { padding: 17px 18px; border-bottom: 1px solid var(--color-border); text-align: left; vertical-align: top; line-height: 1.55; }
+.mudra-curriculum th { background: var(--color-bg-secondary); color: var(--color-primary-light); font-family: var(--font-heading); font-size: 1.12rem; font-weight: 600; letter-spacing: .01em; }
+.mudra-curriculum th:first-child { border-top-left-radius: var(--radius-md); }
+.mudra-curriculum th:last-child { border-top-right-radius: var(--radius-md); }
+.mudra-curriculum td { color: var(--color-text-muted); }
+.mudra-curriculum td:first-child { width: 24%; color: var(--color-heading); font-weight: 600; }
+.mudra-curriculum td:nth-child(2) { width: 42%; }
+.mudra-curriculum td:nth-child(3) { width: 34%; }
+.mudra-curriculum tr:nth-child(even) td { background: var(--pill-bg); }
+.mudra-curriculum tr:last-child td { border-bottom: 0; }
+.mudra-module-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 34px; }
+.mudra-module-card { position: relative; display: block; height: 190px; padding: 24px; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-bg-card); color: inherit; text-decoration: none; box-shadow: var(--box-shadow-card); transition: var(--transition-smooth); }
+.mudra-module-card:hover { transform: translateY(-4px); border-color: var(--color-border-glow); }
+.mudra-module-card > span { color: var(--color-primary); font-size: .82rem; font-weight: 700; letter-spacing: .12em; }
+.mudra-module-card h3 { margin: 12px 0 8px; font-size: 1.3rem; }
+.mudra-module-card p { margin: 0; color: var(--color-text-muted); line-height: 1.55; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mudra-module-card b { display: none; }
+.mudra-collection-card { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-top: 34px; padding: 28px; border: 1px solid var(--color-border-glow); border-radius: var(--radius-lg); background: linear-gradient(135deg, var(--color-bg-secondary), var(--color-bg-card)); box-shadow: var(--shadow-gold); }
+.mudra-collection-card h2 { margin: 4px 0 8px; }
+.mudra-collection-card p { max-width: 680px; margin: 0; color: var(--color-text-muted); }
+.mudra-collection-kicker { color: var(--color-primary); font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.mudra-library-toolbar { display: grid; grid-template-columns: minmax(0, 1fr) 220px; gap: 16px; max-width: 1000px; margin: 30px auto 0; padding: 20px; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-bg-card); }
+.mudra-library-toolbar label { display: block; margin-bottom: 7px; color: var(--color-text-muted); font-size: .84rem; font-weight: 600; }
+.mudra-library-toolbar input, .mudra-library-toolbar select { width: 100%; padding: 13px 14px; border: 1px solid var(--input-border); border-radius: var(--radius-sm); background: var(--input-bg); color: var(--input-text); font: inherit; }
+.mudra-library-meta { display: flex; align-items: center; justify-content: space-between; max-width: 1000px; margin: 16px auto; color: var(--color-text-muted); }
+.mudra-library-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; max-width: 1000px; margin: 0 auto; }
+.mudra-library-card { position: relative; min-height: 180px; padding: 22px 18px; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-bg-card); box-shadow: var(--box-shadow-card); }
+.mudra-library-card { width: 100%; color: inherit; font: inherit; text-align: left; cursor: pointer; transition: var(--transition-smooth); }
+.mudra-library-card:hover { transform: translateY(-3px); border-color: var(--color-border-glow); }
+.mudra-detail-modal[hidden] { display: none; }
+.mudra-detail-modal { position: fixed; inset: 0; z-index: 3000; display: grid; place-items: start center; padding: 92px 24px 24px; }
+.mudra-detail-backdrop { position: absolute; inset: 0; background: rgba(5, 3, 12, .78); backdrop-filter: blur(6px); }
+.mudra-detail-dialog { position: relative; z-index: 1; width: min(680px, 100%); max-height: calc(100vh - 116px); overflow: auto; padding: 34px; border: 1px solid var(--color-border-glow); border-radius: var(--radius-lg); background: var(--modal-bg); box-shadow: var(--box-shadow-card); }
+.mudra-detail-close { position: absolute; top: 12px; right: 16px; border: 0; background: transparent; color: var(--color-text-muted); font-size: 2rem; cursor: pointer; }
+.mudra-detail-visual { display: grid; place-items: center; height: 150px; margin: -8px 0 18px; border-radius: var(--radius-md); background: var(--pill-bg); }
+.mudra-detail-visual img { width: 180px; height: 140px; }
+.mudra-detail-dialog h2 { margin: 8px 0 12px; }
+.mudra-detail-dialog h3 { margin: 24px 0 8px; font-family: var(--font-body); font-size: 1rem; color: var(--color-primary); }
+.mudra-detail-dialog p, .mudra-detail-dialog li { color: var(--color-text-muted); line-height: 1.65; }
+.mudra-detail-dialog ol, .mudra-detail-dialog ul { padding-left: 22px; }
+.mudra-detail-note { margin-top: 22px; padding: 14px 16px; border-left: 3px solid var(--color-primary); background: var(--pill-bg); }
+.mudra-library-number { position: absolute; top: 16px; right: 16px; color: var(--color-primary); font-size: .75rem; font-weight: 700; }
+.mudra-library-category { color: var(--color-primary); font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.mudra-library-card h3 { margin: 16px 0 7px; font-size: 1.25rem; }
+.mudra-library-card p { margin: 0 0 12px; color: var(--color-text-muted); line-height: 1.45; }
+.mudra-library-card small { color: var(--color-text-dim); line-height: 1.45; }
+.mudra-empty-state { max-width: 1000px; margin: 40px auto; color: var(--color-text-muted); text-align: center; }
+.mudra-library-footer { max-width: 1000px; margin: 28px auto 0; }
+@media (max-width: 900px) { .mudra-library-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 680px) { .mudra-library-toolbar { grid-template-columns: 1fr; } .mudra-library-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 440px) { .mudra-library-grid { grid-template-columns: 1fr; } }
+@media (max-width: 640px) { .mudra-collection-card { align-items: flex-start; flex-direction: column; } }
+.foundation-lesson { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; max-width: 1000px; margin: 0 auto 28px; }
+.foundation-wide { grid-column: 1 / -1; }
+.foundation-lesson > .mudra-course-card.foundation-wide:nth-last-child(2) { grid-column: auto; }
+.foundation-table { margin-top: 20px; }
+.foundation-table td { padding: 13px 16px; }
+@media (max-width: 900px) { .mudra-module-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .mudra-module-grid { grid-template-columns: 1fr; } }
+@media (max-width: 700px) { .foundation-lesson { grid-template-columns: 1fr; } .foundation-wide { grid-column: auto; } }
+.mudra-course-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; max-width: 1000px; margin: 0 auto; }
+.mudra-course-grid .mudra-intro-card { grid-column: 1 / -1; max-width: none; margin: 0; }
+.mudra-course-card { padding: 26px; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-bg-card); box-shadow: var(--box-shadow-card); }
+.mudra-course-card h2 { margin: 0 0 10px; font-size: 1.35rem; }
+.mudra-course-card p { margin: 0; color: var(--color-text-muted); line-height: 1.7; }
+.mudra-safety-card { border-color: var(--badge-green-border); }
+.mudra-course-card-wide { grid-column: 1 / -1; }
+@media (max-width: 768px) {
+  .mudra-course-grid { grid-template-columns: 1fr; }
+  .mudra-course-grid .mudra-intro-card { grid-column: auto; }
+  .mudra-course-card-wide { grid-column: auto; }
+}
 
 html[lang="hi"] .numerology-lab-link {
   max-width: 150px;

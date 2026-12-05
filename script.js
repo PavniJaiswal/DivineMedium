@@ -23,6 +23,7 @@ function toggleTheme() {
   } catch (e) {
     console.error("Local storage error:", e);
   }
+  if (typeof window.updateGyanIllustration === "function") window.updateGyanIllustration();
 }
 
 // ==========================================================================
@@ -78,6 +79,15 @@ function setLanguage(lang) {
       el.setAttribute("placeholder", trans[key]);
     }
   });
+
+  if (typeof window.refreshAllMudrasLibrary === "function") {
+    window.refreshAllMudrasLibrary();
+    const mudraModal = document.getElementById("mudra-detail-modal");
+    if (mudraModal) {
+      mudraModal.hidden = true;
+      document.body.style.overflow = "";
+    }
+  }
 
   // If a modal is currently open, re-render it in the new language
   if (activeModalKey) {
@@ -340,6 +350,106 @@ function initNumerologyLab() {
     sessionStorage.removeItem("divine_medium_numerology_access");
     setNumerologyLabAccess(false);
   });
+}
+
+// ========================================================================
+// Hast Mudra Therapy Course (separate front-end demo gate)
+function setMudraCourseAccess(isSignedIn) {
+  const authCard = document.getElementById("mudra-auth-card");
+  if (authCard) authCard.hidden = !isSignedIn;
+}
+
+function initMudraCourse() {
+  const loginForm = document.getElementById("mudra-login-form");
+  const error = document.getElementById("mudra-login-error");
+  const logoutButton = document.getElementById("mudra-logout");
+  if (document.getElementById("mudra-course-material")) {
+    if (sessionStorage.getItem("divine_medium_mudra_access") !== "true") {
+      window.location.href = "../sign-in/";
+      return;
+    }
+    if (logoutButton) logoutButton.addEventListener("click", () => {
+      sessionStorage.removeItem("divine_medium_mudra_access");
+      window.location.href = "../sign-in/";
+    });
+    return;
+  }
+  if (!loginForm || !error) return;
+  loginForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const email = document.getElementById("mudra-email").value.trim().toLowerCase();
+    const password = document.getElementById("mudra-password").value;
+    if (email !== "mudra@divinemedium.com" || password !== "MudraCourse123!") {
+      error.classList.add("visible");
+      return;
+    }
+    sessionStorage.setItem("divine_medium_mudra_access", "true");
+    error.classList.remove("visible");
+    window.location.href = "../course-material/";
+  });
+}
+
+function initAllMudrasLibrary() {
+  const grid = document.getElementById("mudra-library-grid");
+  const search = document.getElementById("mudra-search");
+  const category = document.getElementById("mudra-category");
+  const count = document.getElementById("mudra-result-count");
+  const empty = document.getElementById("mudra-empty-state");
+  const clear = document.getElementById("mudra-clear-filters");
+  if (!grid || !search || !category || !count || !empty || !clear) return;
+  const modal = document.getElementById("mudra-detail-modal");
+  const illustration = modal?.querySelector(".mudra-detail-visual img");
+  let activeMudraName = "Gyan Mudra";
+  const updateGyanIllustration = (mudraName = activeMudraName) => {
+    if (illustration) {
+      const slug = mudraName === "Adi Mudra" ? "adi" : mudraName === "Chinmaya Mudra" ? "chinmaya" : mudraName === "Chin Mudra" ? "chin" : "gyan";
+      illustration.src = document.documentElement.getAttribute("data-theme") === "dark" ? `../../../assets/mudra-${slug}-dark.png` : `../../../assets/mudra-${slug}-light.png`;
+    }
+  };
+  window.updateGyanIllustration = updateGyanIllustration;
+  updateGyanIllustration();
+  const localizeLibrary = () => {
+    const hi = currentLang === "hi";
+    const text = hi ? {search:"मुद्राएं खोजें", placeholder:"नाम, श्रेणी या उद्देश्य से खोजें…", category:"श्रेणी", all:"सभी श्रेणियां", clear:"फ़िल्टर हटाएं", empty:"आपकी खोज से कोई मुद्रा नहीं मिली।", focus:"एकाग्रता · जागरूकता", posture:"अंगूठे और तर्जनी के अगले भाग को हल्के से स्पर्श करें।", categoryName:"पंचतत्व"} : {search:"Search mudras", placeholder:"Search by name, category, or focus…", category:"Category", all:"All categories", clear:"Clear filters", empty:"No mudras match your search.", focus:"Focus · awareness", posture:"Thumb and index finger touch gently.", categoryName:"Panchatattva"};
+    document.querySelector('label[for="mudra-search"]').textContent = text.search; document.getElementById("mudra-search").placeholder = text.placeholder; document.querySelector('label[for="mudra-category"]').textContent = text.category; document.querySelector('#mudra-category option[value="all"]').textContent = text.all; clear.textContent = text.clear; empty.textContent = text.empty;
+    return text;
+  };
+  const mudras = [
+    ["Gyan Mudra", "element", "Focus · awareness", "Thumb and index finger touch gently."],
+    ["Chin Mudra", "meditation", "Introversion · steadiness", "Thumb and index touch; palms face down."],
+    ["Chinmaya Mudra", "prana", "Inward energy awareness", "Thumb and index touch; other fingers fold."],
+    ["Adi Mudra", "meditation", "Quiet · foundational practice", "Thumb folds into the palm; fingers cover it."],
+  ];
+  const render = () => {
+    const query = search.value.trim().toLowerCase();
+    const selected = category.value;
+    const filtered = mudras.filter(([name, type, focus, posture]) => selected === "all" || type === selected).filter((item) => item.join(" ").toLowerCase().includes(query));
+    count.textContent = `${filtered.length} mudra${filtered.length === 1 ? "" : "s"}`;
+    empty.hidden = filtered.length > 0;
+    const text = localizeLibrary();
+    const localizedNames = { "Gyan Mudra": "ज्ञान मुद्रा", "Chin Mudra": "चिन् मुद्रा", "Chinmaya Mudra": "चिन्मय मुद्रा", "Adi Mudra": "आदि मुद्रा" };
+    grid.innerHTML = filtered.map(([name, type], index) => `<button class="mudra-library-card" type="button" data-mudra-name="${name}"><div class="mudra-library-number">${String(index + 1).padStart(2, "0")}</div><span class="mudra-library-category">${text.categoryName}</span><h3>${currentLang === "hi" ? localizedNames[name] : name}</h3><p>${currentLang === "hi" ? ({"Chin Mudra":"अंतर्मुखता · स्थिरता", "Chinmaya Mudra":"भीतरी ऊर्जा-जागरूकता", "Adi Mudra":"शांति · आरंभिक अभ्यास", "Gyan Mudra":text.focus}[name]) : filtered[index][2]}</p><small>${currentLang === "hi" ? ({"Chin Mudra":"अंगूठा-तर्जनी जुड़ी; हथेलियां नीचे", "Chinmaya Mudra":"बाकी उंगलियां मुड़ी हुई", "Adi Mudra":"अंगूठा हथेली के भीतर", "Gyan Mudra":text.posture}[name]) : filtered[index][3]}</small></button>`).join("");
+  };
+  grid.addEventListener("click", (event) => {
+    const card = event.target.closest("[data-mudra-name]");
+    if (!card || !modal) return;
+    const hi = currentLang === "hi";
+    const names = { "Gyan Mudra": hi ? "ज्ञान मुद्रा / Knowledge Mudra" : "Gyan Mudra / Knowledge Mudra", "Chin Mudra": hi ? "चिन् मुद्रा / Chin Mudra" : "Chin Mudra", "Chinmaya Mudra": hi ? "चिन्मय मुद्रा / Chinmaya Mudra" : "Chinmaya Mudra", "Adi Mudra": hi ? "आदि मुद्रा / Adi Mudra" : "Adi Mudra" };
+    const summaries = { "Gyan Mudra": hi ? "अंगूठे और तर्जनी को हल्के से मिलाएं और हथेलियां ऊपर रखें।" : "Touch the thumb and index fingertips and rest palms upward.", "Chin Mudra": hi ? "अंगूठे-तर्जनी को जोड़ें, बाकी उंगलियां सीधी रखें और हथेलियां नीचे रखें।" : "Join thumb and index, extend the other fingers, and rest palms downward.", "Chinmaya Mudra": hi ? "अंगूठे-तर्जनी को जोड़कर बाकी उंगलियों को सहज मोड़ें।" : "Join thumb and index, then fold the other fingers into a relaxed fist.", "Adi Mudra": hi ? "अंगूठे को हथेली में मोड़कर बाकी उंगलियों से ढकें।" : "Fold the thumb into the palm and gently cover it with the other fingers." };
+    const dialog = modal.querySelector(".mudra-detail-dialog");
+    activeMudraName = card.dataset.mudraName;
+    dialog.querySelector("h2").textContent = names[activeMudraName];
+    updateGyanIllustration(activeMudraName);
+    dialog.querySelector("p").textContent = summaries[card.dataset.mudraName];
+    modal.hidden = false; document.body.style.overflow = "hidden";
+  });
+  window.refreshAllMudrasLibrary = render;
+  modal?.querySelectorAll("[data-mudra-close]").forEach((button) => button.addEventListener("click", () => { modal.hidden = true; document.body.style.overflow = ""; }));
+  localizeLibrary();
+  search.addEventListener("input", render);
+  category.addEventListener("change", render);
+  clear.addEventListener("click", () => { search.value = ""; category.value = "all"; render(); search.focus(); });
+  render();
 }
 
 function initRootNumberCalculator() {
@@ -632,17 +742,24 @@ async function loadSharedHeader() {
   const target = document.getElementById("shared-header") || document.querySelector(".site-header");
   if (!target) return;
 
-  // All current pages live one directory below the repository root.
-  const headerPath = "../components/header.html";
+  // Pages can be nested at different depths; each page may override this path.
+  const headerPath = document.body.dataset.headerPath || "../components/header.html";
 
   try {
     const response = await fetch(headerPath);
     if (!response.ok) throw new Error(`Header request failed: ${response.status}`);
     const headerMarkup = await response.text();
-    if (target.id === "shared-header") {
-      target.outerHTML = headerMarkup.trim();
-    } else {
-      target.outerHTML = headerMarkup.trim();
+    target.outerHTML = headerMarkup.trim();
+
+    // The shared component uses one-level-relative URLs. Rewrite them for
+    // deeper pages such as /mudra-therapy/sign-in/ and /course-material/.
+    const relativeRoot = (headerPath.match(/^(?:\.\.\/)+/) || ["../"])[0];
+    const loadedHeader = document.querySelector(".site-header");
+    if (loadedHeader && relativeRoot !== "../") {
+      loadedHeader.querySelectorAll("a[href^='../'], img[src^='../']").forEach((element) => {
+        const attribute = element.hasAttribute("href") ? "href" : "src";
+        element.setAttribute(attribute, element.getAttribute(attribute).replace(/^\.\.\//, relativeRoot));
+      });
     }
   } catch (error) {
     console.error("Unable to load shared header:", error);
@@ -658,6 +775,8 @@ document.addEventListener("DOMContentLoaded", async () => {
   initTheme();
   setLanguage(currentLang);
   initNumerologyLab();
+  initMudraCourse();
+  initAllMudrasLibrary();
   initRootNumberCalculator();
   initLifePathCalculator();
   initKuaCalculator();
