@@ -425,7 +425,35 @@ function initUnifiedNumerologyCalculator() {
   const gender = document.getElementById("unified-gender");
   const results = document.getElementById("unified-results");
   const error = document.getElementById("unified-calculator-error");
-  if (!form || !input || !gender || !results || !error) return;
+  const insight = document.getElementById("root-insight");
+  const lifePathInsight = document.getElementById("life-path-insight");
+  if (!form || !input || !gender || !results || !error || !insight || !lifePathInsight) return;
+
+  const rootQualities = {
+    0: { title: "The open field", dates: "Born on the 10th, 20th, or 30th", strengths: ["Infinite", "Open-minded", "Full of potential", "Welcomes new beginnings"], growth: ["Can feel limitless", "May struggle with direction", "Needs grounding"] },
+    1: { title: "The initiator", dates: "", strengths: ["Confident", "Independent", "Natural leader"], growth: ["Ego-centric", "Controlling"] },
+    2: { title: "The nurturer", dates: "Born on the 2nd, 11th, 20th, or 29th", strengths: ["Emotional", "Sensitive", "Supportive"], growth: ["Mood swings", "Dependent"] },
+    3: { title: "The storyteller", dates: "Born on the 3rd, 12th, 21st, or 30th", strengths: ["Expressive", "Optimistic", "Social and fun"], growth: ["Gossipy", "Superficial"] },
+    4: { title: "The builder", dates: "Born on the 4th, 13th, 22nd, or 31st", strengths: ["Practical", "Dependable", "Disciplined"], growth: ["Intolerant", "Stubborn"] },
+    5: { title: "The explorer", dates: "", strengths: ["Enthusiastic", "Versatile", "Adaptable"], growth: ["Unpredictable", "Unreliable"] },
+    6: { title: "The caregiver", dates: "Born on the 6th, 15th, or 24th", strengths: ["Caring", "Responsible", "Helpful"], growth: ["Possessive", "Jealous"] },
+    7: { title: "The seeker", dates: "Born on the 7th, 16th, or 25th", strengths: ["Analytical", "Calm", "Intuitive"], growth: ["Suspicious", "Withdrawn"] },
+    8: { title: "The achiever", dates: "Born on the 8th, 17th, or 26th", strengths: ["Realistic", "Hardworking", "Ambitious"], growth: ["Dominating", "Materialistic"] },
+    9: { title: "The humanitarian", dates: "Born on the 9th, 18th, or 27th", strengths: ["Energetic", "Passionate", "Generous"], growth: ["Aggressive", "Revengeful"] }
+  };
+
+  const renderList = (element, items) => { element.innerHTML = items.map((item) => `<li>${item}</li>`).join(""); };
+  const lifePathQualities = {
+    1: { planet: "Sun · Number 1", day: "Sunday", qualities: "Soul energy, confidence, consistency, power, self-growth and development", signifies: "Self, masculinity, the future, the soul, momentary anger, gold and the East." },
+    2: { planet: "Moon · Number 2", day: "Monday", qualities: "Peace of mind, connection, the public, nurturing and the mother", signifies: "Mind, reflection, femininity, night, emotions, silver and the North-East." },
+    3: { planet: "Jupiter · Number 3", day: "Thursday", qualities: "Knowledge, expansion, children, education, spirituality, teachers and optimism", signifies: "The spiritual teacher, guide, truth, religion and philosophy." },
+    4: { planet: "Rahu · Number 4", day: "Saturday", qualities: "Obsession, attachment, distorted perception, psychic ability and extremes", signifies: "Fame, foreign lands, fulfilment of worldly desires, status, power and worldly success." },
+    5: { planet: "Mercury · Number 5", day: "Wednesday", qualities: "Speech, communication, skills, intellect, dexterity, curiosity and playfulness", signifies: "Intelligence, wisdom, education, speech, writing and communication." },
+    6: { planet: "Venus · Number 6", day: "Friday", qualities: "Pleasure, love, sensual desire, happiness, service, devotion and vitality", signifies: "The feminine spirit, beauty, grace, charm, refinement, luxury, wealth and charisma." },
+    7: { planet: "Ketu · Number 7", day: "Tuesday", qualities: "Dissatisfaction, detachment, solitude, intense scrutiny and liberation", signifies: "Loss, perception, wisdom, self-doubt, negation, fantasies, confusion and illusions." },
+    8: { planet: "Saturn · Number 8", day: "Saturday", qualities: "Ambition, responsibility, perseverance, hard work, stress and isolation", signifies: "Discipline, order, structure, dependability, stability, separation, solitude and limitation." },
+    9: { planet: "Mars · Number 9", day: "Tuesday", qualities: "Physical strength, focus, opinions, aggression, logic, discipline and determination", signifies: "Energy, action, passion, courage, strength, motivation, anger, boldness, injury, war, red and the South." }
+  };
 
   form.addEventListener("submit", (event) => {
     event.preventDefault();
@@ -456,8 +484,56 @@ function initUnifiedNumerologyCalculator() {
     document.getElementById("unified-root-value").textContent = root;
     document.getElementById("unified-life-path-value").textContent = lifePathSum > 9 ? `${lifePathSum}/${lifePathReduced}` : lifePathReduced;
     document.getElementById("unified-kua-value").textContent = kua;
+    const insightNumber = [10, 20, 30].includes(day) ? 0 : root;
+    const insightData = rootQualities[insightNumber];
+    document.getElementById("root-insight-title").textContent = insightData.title;
+    document.getElementById("root-insight-number").textContent = insightNumber;
+    document.getElementById("root-insight-dates").textContent = insightData.dates;
+    renderList(document.getElementById("root-insight-strengths"), insightData.strengths);
+    renderList(document.getElementById("root-insight-growth"), insightData.growth);
+    insight.hidden = false;
+    const lifePathData = lifePathQualities[lifePathReduced];
+    document.getElementById("life-path-insight-title").textContent = lifePathData.planet;
+    document.getElementById("life-path-insight-number").textContent = lifePathReduced;
+    document.getElementById("life-path-insight-day").textContent = `Associated day: ${lifePathData.day}`;
+    document.getElementById("life-path-insight-signifies").textContent = `Signifies: ${lifePathData.signifies}`;
+    document.getElementById("life-path-insight-qualities").innerHTML = `<strong>Key themes</strong><span>${lifePathData.qualities}</span>`;
+    lifePathInsight.hidden = false;
     error.classList.remove("visible");
     results.hidden = false;
+  });
+}
+
+function initNameNumberCalculator() {
+  const form = document.getElementById("name-number-form");
+  const input = document.getElementById("name-number-input");
+  const result = document.getElementById("name-number-result");
+  const value = document.getElementById("name-number-value");
+  const breakdown = document.getElementById("name-number-breakdown");
+  const error = document.getElementById("name-number-error");
+  if (!form || !input || !result || !value || !breakdown || !error) return;
+
+  const chaldeanValues = { A: 1, B: 2, C: 3, D: 4, E: 5, U: 6, O: 7, F: 8, I: 1, K: 2, G: 3, M: 4, H: 5, V: 6, Z: 7, P: 8, J: 1, R: 2, L: 3, T: 4, N: 5, W: 6, Q: 1, S: 3, X: 5, Y: 1 };
+  const reduceNumber = (number) => {
+    let reduced = number;
+    while (reduced > 9) reduced = String(reduced).split("").reduce((sum, digit) => sum + Number(digit), 0);
+    return reduced;
+  };
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const letters = input.value.toUpperCase().replace(/[^A-Z]/g, "").split("");
+    if (!letters.length) {
+      error.classList.add("visible");
+      result.hidden = true;
+      return;
+    }
+    const total = letters.reduce((sum, letter) => sum + (chaldeanValues[letter] || 0), 0);
+    const reduced = reduceNumber(total);
+    value.textContent = reduced;
+    breakdown.textContent = `${input.value.trim()} → ${total}/${reduced}`;
+    error.classList.remove("visible");
+    result.hidden = false;
   });
 }
 
@@ -467,7 +543,9 @@ function initLoShuCalculator() {
   const genderInput = document.getElementById("loshu-gender");
   const results = document.getElementById("loshu-results");
   const error = document.getElementById("loshu-error");
-  if (!form || !dateInput || !genderInput || !results || !error) return;
+  const remediesList = document.getElementById("loshu-remedies-list");
+  const remediesSummary = document.getElementById("loshu-remedies-summary");
+  if (!form || !dateInput || !genderInput || !results || !error || !remediesList || !remediesSummary) return;
 
   const reduceNumber = (number) => {
     let value = number;
@@ -488,6 +566,18 @@ function initLoShuCalculator() {
     const target = document.getElementById(targetId);
     const order = [4, 9, 2, 3, 5, 7, 8, 1, 6];
     target.innerHTML = order.map((digit) => `<div class="loshu-cell">${counts[digit] ? String(digit).repeat(counts[digit]) : ""}</div>`).join("");
+  };
+
+  const remedies = {
+    1: { element: "Water", className: "water", action: "Drink water and offer water to the Sun." },
+    2: { element: "Earth", className: "earth", action: "Wear a clear quartz crystal bracelet or necklace." },
+    3: { element: "Wood", className: "wood", action: "Wear or use wooden items such as pens, bracelets or furniture." },
+    4: { element: "Wood", className: "wood", action: "Wear or use wooden items such as pens, bracelets or furniture." },
+    5: { element: "Earth", className: "earth", action: "Wear a clear quartz crystal bracelet or necklace." },
+    6: { element: "Metal", className: "metal", action: "Wear a mixed-metal strap watch." },
+    7: { element: "Metal", className: "metal", action: "Wear a mixed-metal strap watch." },
+    8: { element: "Earth", className: "earth", action: "Wear a clear quartz crystal bracelet or necklace." },
+    9: { element: "Fire", className: "fire", action: "Wear a red thread." }
   };
 
   form.addEventListener("submit", (event) => {
@@ -513,14 +603,57 @@ function initLoShuCalculator() {
     renderGrid("loshu-grid-level-1", baseCounts);
     renderGrid("loshu-grid-level-2", level2);
     renderGrid("loshu-grid-level-3", level3);
+    const missingNumbers = Object.keys(remedies).map(Number).filter((number) => !level3[number]);
+    remediesSummary.textContent = missingNumbers.length
+      ? `Your Level 3 Lo Shu grid is missing ${missingNumbers.length} number${missingNumbers.length === 1 ? "" : "s"}. Consider these supportive practices:`
+      : "Your Level 3 Lo Shu grid contains all numbers from 1 to 9; no missing-number remedies are shown.";
+    const groupedRemedies = missingNumbers.reduce((groups, number) => {
+      const remedy = remedies[number];
+      const key = `${remedy.element}-${remedy.action}`;
+      if (!groups[key]) groups[key] = { ...remedy, numbers: [] };
+      groups[key].numbers.push(number);
+      return groups;
+    }, {});
+    remediesList.style.setProperty("--remedy-columns", Object.keys(groupedRemedies).length);
+    remediesList.innerHTML = Object.values(groupedRemedies).map((remedy) => {
+      const numberLabel = remedy.numbers.length > 1
+        ? `Numbers ${remedy.numbers.join(", ")}`
+        : `Number ${remedy.numbers[0]}`;
+      return `<article><span class="remedy-element ${remedy.className}">${remedy.element}</span><h3>${numberLabel}</h3><p>${remedy.action}</p></article>`;
+    }).join("");
+    document.getElementById("loshu-generated-remedies").hidden = !missingNumbers.length;
     error.classList.remove("visible");
     results.hidden = false;
   });
 }
 
+// Shared header loader keeps every page on the same navigation component.
+async function loadSharedHeader() {
+  const target = document.getElementById("shared-header") || document.querySelector(".site-header");
+  if (!target) return;
+
+  // All current pages live one directory below the repository root.
+  const headerPath = "../components/header.html";
+
+  try {
+    const response = await fetch(headerPath);
+    if (!response.ok) throw new Error(`Header request failed: ${response.status}`);
+    const headerMarkup = await response.text();
+    if (target.id === "shared-header") {
+      target.outerHTML = headerMarkup.trim();
+    } else {
+      target.outerHTML = headerMarkup.trim();
+    }
+  } catch (error) {
+    console.error("Unable to load shared header:", error);
+  }
+}
+
 // DOM Initializer & Scroll Listeners
 // ==========================================================================
-document.addEventListener("DOMContentLoaded", () => {
+document.addEventListener("DOMContentLoaded", async () => {
+  await loadSharedHeader();
+
   // Apply initial theme and language
   initTheme();
   setLanguage(currentLang);
@@ -529,6 +662,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initLifePathCalculator();
   initKuaCalculator();
   initUnifiedNumerologyCalculator();
+  initNameNumberCalculator();
   initLoShuCalculator();
 
   const header = document.getElementById("header");

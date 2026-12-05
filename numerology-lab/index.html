@@ -8,14 +8,7 @@
   <script src="../translations.js?v=4"></script>
 </head>
 <body class="standalone-page">
-  <header class="site-header standalone-header">
-    <div class="nav-container">
-      <a href="../home/" class="brand-logo" aria-label="Back to DivineMedium home">
-        <div class="logo-symbol"><img src="../assets/logo.jpg" alt="DivineMedium logo" class="brand-logo-img" /></div>
-        <div class="brand-text"><span class="brand-name">DivineMedium</span><span class="brand-byline">by Ansshu Jaiswal</span></div>
-      </a>
-    </div>
-  </header>
+  <div id="shared-header"></div>
 
   <main class="standalone-main">
     <nav class="standalone-crumbs" aria-label="Page path"><a href="../home/">Home</a><span>›</span><strong>Numerology Lab</strong></nav>
@@ -54,14 +47,41 @@
               <div><span>Life-Path Number</span><strong id="unified-life-path-value"></strong></div>
               <div><span>KUA Number</span><strong id="unified-kua-value"></strong></div>
             </div>
+            <section class="root-insight" id="root-insight" hidden aria-live="polite">
+              <div class="root-insight-heading">
+                <div>
+                  <span class="root-insight-kicker">Your birth-date energy</span>
+                  <h4 id="root-insight-title"></h4>
+                </div>
+                <span class="root-insight-number" id="root-insight-number"></span>
+              </div>
+              <p class="root-insight-dates" id="root-insight-dates"></p>
+              <div class="root-insight-columns">
+                <div class="root-quality-list positive"><h5>Natural strengths</h5><ul id="root-insight-strengths"></ul></div>
+                <div class="root-quality-list growth"><h5>Growth edges</h5><ul id="root-insight-growth"></ul></div>
+              </div>
+            </section>
+            <section class="life-path-insight" id="life-path-insight" hidden aria-live="polite">
+              <div class="life-path-insight-heading">
+                <div>
+                  <span class="root-insight-kicker">9 planets · 9 numbers</span>
+                  <h4 id="life-path-insight-title"></h4>
+                </div>
+                <span class="root-insight-number" id="life-path-insight-number"></span>
+              </div>
+              <p class="root-insight-dates" id="life-path-insight-day"></p>
+              <p class="life-path-signifies" id="life-path-insight-signifies"></p>
+              <div class="life-path-qualities" id="life-path-insight-qualities"></div>
+            </section>
           </article>
           <div class="numerology-definitions">
             <p><strong data-i18n="numerology.lab.rootInfoTitle">What is a Root Number?</strong> <span data-i18n="numerology.lab.rootInfo">In numerology, the total number of the date of birth is called the Root Number. It is based only on the day you were born and ranges from 1 to 9.</span></p>
             <p><strong data-i18n="numerology.lab.lifePathInfoTitle">What is a Life-Path Number?</strong> <span data-i18n="numerology.lab.lifePathInfo">The Life-Path Number is calculated from your full date of birth. It is one of the most influential numbers in a numerology chart and is used to describe character, strengths, weaknesses, talents, ambitions, and the tone of life experiences.</span></p>
             <p><strong data-i18n="numerology.lab.kuaInfoTitle">What is a KUA Number?</strong> <span data-i18n="numerology.lab.kuaInfo">The KUA Number is calculated from the lunar birth year and sex at birth. Births before February 4 are treated as belonging to the previous Chinese-calendar year.</span></p>
           </div>
-          <h3 class="lab-subsection-title" data-i18n="numerology.lab.loshu">Lo Shu Grid Calculator</h3>
+          <h3 class="lab-subsection-title">Advanced Numerology Calculators</h3>
           <a class="loshu-entry-card" href="../loshu-grid/"><div><h3 data-i18n="numerology.lab.loshu">Lo Shu Grid Calculator</h3><p data-i18n="numerology.lab.loshuIntro">Choose a calculation level. The calculation inputs and rules will be connected here once you share the Lo Shu method.</p></div><b>→</b></a>
+          <a class="loshu-entry-card" href="../name-number/"><div><h3>Name Number Calculator</h3><p>Calculate a name vibration using Chaldean Numerology.</p></div><b>→</b></a>
         </div>
       </div>
     </section>

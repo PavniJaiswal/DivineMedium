@@ -8,11 +8,7 @@
   <script src="../translations.js?v=4"></script>
 </head>
 <body class="standalone-page">
-  <header class="site-header standalone-header">
-    <div class="nav-container">
-      <a href="../home/" class="brand-logo" aria-label="Back to DivineMedium home"><div class="logo-symbol"><img src="../assets/logo.jpg" alt="DivineMedium logo" class="brand-logo-img" /></div><div class="brand-text"><span class="brand-name">DivineMedium</span><span class="brand-byline">by Ansshu Jaiswal</span></div></a>
-    </div>
-  </header>
+  <div id="shared-header"></div>
   <main class="standalone-main">
     <nav class="standalone-crumbs" aria-label="Page path"><a href="../home/">Home</a><span>›</span><a href="../numerology-lab/">Numerology Lab</a><span>›</span><strong>Lo Shu Grid</strong></nav>
     <section class="numerology-lab-section">
@@ -26,12 +22,34 @@
             <button class="btn btn-primary" type="submit" data-i18n="numerology.lab.loshuCalculate">Generate Lo Shu Grids</button>
             <p class="loshu-error" id="loshu-error" data-i18n="numerology.lab.loshuInvalid">Please enter a valid date and select sex at birth to generate the grids.</p>
           </form>
-          <p class="loshu-note" data-i18n="numerology.lab.loshuNote">Zeroes are not placed in the grid. Repeated digits are shown together, following the supplied examples.</p>
+          <p class="loshu-note" data-i18n="numerology.lab.loshuNote">Zeroes are not placed in the grid. Repeated digits are shown together.</p>
           <div class="loshu-results" id="loshu-results" hidden>
             <section class="loshu-result-section"><h3 data-i18n="numerology.lab.loshuLevel1">Level 1</h3><div class="loshu-grid" id="loshu-grid-level-1"></div></section>
             <section class="loshu-result-section"><h3 data-i18n="numerology.lab.loshuLevel2">Level 2</h3><div class="loshu-grid" id="loshu-grid-level-2"></div></section>
             <section class="loshu-result-section"><h3 data-i18n="numerology.lab.loshuLevel3">Level 3</h3><div class="loshu-grid" id="loshu-grid-level-3"></div></section>
+            <section class="loshu-generated-remedies root-insight" id="loshu-generated-remedies" hidden>
+              <div class="loshu-significance-intro"><p id="loshu-remedies-summary"></p></div>
+              <div class="loshu-remedies-grid" id="loshu-remedies-list"></div>
+            </section>
           </div>
+          <section class="loshu-significance" aria-labelledby="loshu-significance-title">
+            <div class="loshu-significance-intro">
+              <span class="root-insight-kicker">The Bagua · 8 life areas</span>
+              <h2 id="loshu-significance-title">Significance of numbers in the Lo Shu Grid</h2>
+              <p>The basic Feng Shui template, known as the Bagua, is an octagon that connects the numbers in a Lo Shu Grid with key areas of life. Use this guide while reading your generated grids.</p>
+            </div>
+            <div class="loshu-significance-grid">
+              <article><span>1</span><div><h3>Career & planning</h3><p>Sun · Sunday</p></div></article>
+              <article><span>2</span><div><h3>Marriage, happiness & initiative</h3><p>Moon · Monday</p></div></article>
+              <article><span>3</span><div><h3>Health & ancestors</h3><p>Jupiter · Thursday</p></div></article>
+              <article><span>4</span><div><h3>Wealth & prosperity</h3><p>Rahu · Saturday</p></div></article>
+              <article><span>5</span><div><h3>Strength, stability & communication</h3><p>Mercury · Wednesday</p></div></article>
+              <article><span>6</span><div><h3>Helpful nature, friends & luxury</h3><p>Venus · Friday</p></div></article>
+              <article><span>7</span><div><h3>Mental peace, creativity & children</h3><p>Ketu · Tuesday</p></div></article>
+              <article><span>8</span><div><h3>Knowledge, prosperity & memory</h3><p>Saturn · Saturday</p></div></article>
+              <article><span>9</span><div><h3>Name, fame, energy & recognition</h3><p>Mars · Tuesday</p></div></article>
+            </div>
+          </section>
         </div>
       </div>
     </section>

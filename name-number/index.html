@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Name Number Calculator | Numerology Lab</title>
+  <link rel="stylesheet" href="../styles.css?v=5" />
+  <script src="../translations.js?v=4"></script>
+</head>
+<body class="standalone-page">
+  <div id="shared-header"></div>
+  <main class="standalone-main">
+    <nav class="standalone-crumbs" aria-label="Page path"><a href="../home/">Home</a><span>›</span><a href="../numerology-lab/">Numerology Lab</a><span>›</span><strong>Name Number</strong></nav>
+    <section class="numerology-lab-section">
+      <div class="container">
+        <div class="section-header text-center"><div class="section-tag">Chaldean Numerology</div><h1 class="section-title">Name Number Calculator</h1><p class="section-subtitle">Discover the number vibration of a name using the Chaldean system followed by Ansshu.</p></div>
+        <div class="numerology-lab-content name-number-page-content">
+          <form id="name-number-form" class="name-number-form">
+            <div><label for="name-number-input">Full name</label><input id="name-number-input" type="text" autocomplete="name" placeholder="Enter a name" required /></div>
+            <button class="btn btn-primary" type="submit">Calculate Name Number</button>
+            <p class="name-number-error" id="name-number-error">Please enter a name containing at least one letter.</p>
+          </form>
+          <div class="name-number-result" id="name-number-result" hidden><div class="name-number-result-main"><span>Name Number</span><strong id="name-number-value"></strong></div><p id="name-number-breakdown"></p></div>
+          <div class="name-number-info"><p><strong>Chaldean Numerology</strong> uses the vibrations emitted by numbers and their unique characteristics. The system originated in ancient Babylonia and is known for its accuracy and precision in making predictions.</p><p>A name change does not change fate or destiny by itself. It can shift your number vibration, perception and the way people experience your energy—supporting a more positive, progressive path.</p></div>
+          <div class="name-number-rules"><div><b>Rule 1</b><span>Avoid keeping a first or full name that reduces to 2, 4, 7 or 8.</span></div><div><b>Rule 2</b><span>The Name Number should be compatible with both core numbers.</span></div><div><b>Rule 3</b><span>Name correction should not change the sound of the name.</span></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script>if (sessionStorage.getItem("divine_medium_numerology_access") !== "true") window.location.replace("../numerology-lab/");</script>
+  <script src="../script.js?v=4"></script>
+</body>
+</html>
