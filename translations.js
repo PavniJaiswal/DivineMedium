@@ -21,7 +21,7 @@ const translations = {
     // Hero
     "hero.badge": "Holistic Healing & Mind-Body Alignment",
     "hero.title": "Restore Your Natural Balance.<br /><span class=\"gradient-text\">Live a Medicine-Free Life.</span>",
-    "hero.description": "Welcome to <strong>DivineMedium</strong>. Guided by <strong>Ansshu Jaiswal</strong> — Certified Reiki Grandmaster, Hypnotherapist, and Integrative Wellness Coach — we harmonize the body's subtle energies through time-honored modalities to awaken your body’s self-healing intelligence.",
+    "hero.description": "Welcome to <strong>DivineMedium</strong>. Guided by <strong>Ansshu Jaiswal</strong> - Certified Reiki Grandmaster, Hypnotherapist, and Integrative Wellness Coach - we harmonize the body's subtle energies through time-honored modalities to awaken your body’s self-healing intelligence.",
     "hero.btnModalities": "Explore Healing Modalities",
     "hero.btnAbout": "About Ansshu",
     "hero.hl1": "100% Non-Invasive & Natural",
@@ -83,10 +83,9 @@ const translations = {
     "numerology.lab.title": "Numerology Lab",
     "numerology.lab.subtitle": "A gated workspace for Ansshu's guided numerology calculators. Lo Shu Grid calculations will be added after the calculation rules are finalized.",
     "numerology.lab.signin": "Sign in to continue",
-    "numerology.lab.email": "Test email",
-    "numerology.lab.password": "Test password",
+    "numerology.lab.email": "Email",
+    "numerology.lab.password": "Password",
     "numerology.lab.submit": "Sign in",
-    "numerology.lab.demo": "Test access: test@divinemedium.com / DivineTest123!",
     "numerology.lab.error": "Incorrect test credentials. Please try again.",
     "numerology.lab.welcome": "Welcome to the Numerology Lab",
     "numerology.lab.logout": "Sign out",
@@ -211,7 +210,7 @@ const translations = {
     "comm.yt.f3": "✦ Numerology Deep-Dives",
     "comm.yt.btn": "Subscribe on YouTube",
     "comm.fb.badge": "Community & Updates",
-    "comm.fb.desc": "Healing posts, session announcements, and community stories — a place to stay in touch with Ansshu and the DivineMedium practice.",
+    "comm.fb.desc": "Healing posts, session announcements, and community stories - a place to stay in touch with Ansshu and the DivineMedium practice.",
     "comm.fb.f1": "✦ Healing Posts & Stories",
     "comm.fb.f2": "✦ Community Updates",
     "comm.fb.f3": "✦ Session Announcements",
@@ -240,15 +239,15 @@ const translations = {
     "contact.form.submit": "Book Consultation via WhatsApp",
 
     // Options
-    "opt.general": "General Consultation (Recommended) — ₹501",
-    "opt.reiki": "Reiki Energy Healing (Grand Master) — ₹801",
-    "opt.numerology": "Numerology & Birth Chart Vibration — ₹1,101",
-    "opt.acupressure": "Acupressure & Colour Therapy — ₹501",
-    "opt.auricular": "Auricular Therapy (Ear Reflexology) — ₹501",
-    "opt.mudra": "Mudra Coaching for Self-Healing — ₹201",
-    "opt.pendulum": "Pendulum Dowsing & Chakra Analysis — ₹501",
-    "opt.hypno": "Hypnotherapy & Mindset Coaching — ₹801",
-    "opt.holistic": "Holistic (Combination) — ₹1,500",
+    "opt.general": "General Consultation (Recommended) - ₹501",
+    "opt.reiki": "Reiki Energy Healing (Grand Master) - ₹801",
+    "opt.numerology": "Numerology & Birth Chart Vibration - ₹1,101",
+    "opt.acupressure": "Acupressure & Colour Therapy - ₹501",
+    "opt.auricular": "Auricular Therapy (Ear Reflexology) - ₹501",
+    "opt.mudra": "Mudra Coaching for Self-Healing - ₹201",
+    "opt.pendulum": "Pendulum Dowsing & Chakra Analysis - ₹501",
+    "opt.hypno": "Hypnotherapy & Mindset Coaching - ₹801",
+    "opt.holistic": "Holistic (Combination) - ₹1,500",
 
     // Footer
     "footer.desc": "Holistic wellness, energy alignment, and natural non-invasive modalities to inspire and guide individuals toward living a medicine-free, vibrant life.",
@@ -275,7 +274,7 @@ const translations = {
     // Hero
     "hero.badge": "समग्र स्वास्थ्य एवं मन-शरीर संतुलन",
     "hero.title": "प्राकृतिक संतुलन पुनः पाएं।<br /><span class=\"gradient-text\">दवा-मुक्त जीवन जिएं।</span>",
-    "hero.description": "<strong>DivineMedium</strong> में आपका स्वागत है। <strong>अंशु जैसवाल</strong> — रेकी ग्रैंडमास्टर, प्रमाणित हिप्नोथेरेपिस्ट एवं समग्र कल्याण कोच — के मार्गदर्शन में, हम शरीर की सूक्ष्म ऊर्जा को संतुलित कर प्राकृतिक आत्म-उपचार शक्ति को जागृत करते हैं।",
+    "hero.description": "<strong>DivineMedium</strong> में आपका स्वागत है। <strong>अंशु जैसवाल</strong> - रेकी ग्रैंडमास्टर, प्रमाणित हिप्नोथेरेपिस्ट एवं समग्र कल्याण कोच - के मार्गदर्शन में, हम शरीर की सूक्ष्म ऊर्जा को संतुलित कर प्राकृतिक आत्म-उपचार शक्ति को जागृत करते हैं।",
     "hero.btnModalities": "उपचार पद्धतियां देखें",
     "hero.btnAbout": "अंशु के बारे में",
     "hero.hl1": "100% प्राकृतिक एवं अहिंसक",
@@ -337,10 +336,9 @@ const translations = {
     "numerology.lab.title": "अंक ज्योतिष लैब",
     "numerology.lab.subtitle": "अंशु के मार्गदर्शन में अंक ज्योतिष कैलकुलेटर का सुरक्षित कार्यक्षेत्र। लो शू ग्रिड की गणना के नियम साझा होने के बाद यहां जोड़े जाएंगे।",
     "numerology.lab.signin": "जारी रखने के लिए साइन इन करें",
-    "numerology.lab.email": "टेस्ट ईमेल",
-    "numerology.lab.password": "टेस्ट पासवर्ड",
+    "numerology.lab.email": "ईमेल",
+    "numerology.lab.password": "पासवर्ड",
     "numerology.lab.submit": "साइन इन करें",
-    "numerology.lab.demo": "टेस्ट एक्सेस: test@divinemedium.com / DivineTest123!",
     "numerology.lab.error": "टेस्ट क्रेडेंशियल गलत हैं। कृपया दोबारा प्रयास करें।",
     "numerology.lab.welcome": "अंक ज्योतिष लैब में आपका स्वागत है",
     "numerology.lab.logout": "साइन आउट",
@@ -465,7 +463,7 @@ const translations = {
     "comm.yt.f3": "✦ अंक ज्योतिष गहन अध्ययन",
     "comm.yt.btn": "यूट्यूब पर सब्सक्राइब करें",
     "comm.fb.badge": "समुदाय और अपडेट",
-    "comm.fb.desc": "उपचार संबंधी पोस्ट, सत्र की सूचनाएं और समुदाय की कहानियां — अंशु और DivineMedium से जुड़े रहने का स्थान।",
+    "comm.fb.desc": "उपचार संबंधी पोस्ट, सत्र की सूचनाएं और समुदाय की कहानियां - अंशु और DivineMedium से जुड़े रहने का स्थान।",
     "comm.fb.f1": "✦ उपचार पोस्ट और अनुभव",
     "comm.fb.f2": "✦ समुदाय अपडेट",
     "comm.fb.f3": "✦ सत्र की सूचनाएं",
@@ -494,15 +492,15 @@ const translations = {
     "contact.form.submit": "व्हाट्सएप पर परामर्श बुक करें",
 
     // Options
-    "opt.general": "सामान्य परामर्श (अनुशंसित) — ₹501",
-    "opt.reiki": "रेकी ऊर्जा उपचार (ग्रैंड मास्टर) — ₹801",
-    "opt.numerology": "अंक ज्योतिष एवं जन्म चक्र — ₹1,101",
-    "opt.acupressure": "एक्यूप्रेशर एवं कलर थेरेपी — ₹501",
-    "opt.auricular": "ऑरिक्युलर थेरेपी (कान रिफ्लेक्सोलॉजी) — ₹501",
-    "opt.mudra": "मुद्रा हीलिंग कोचिंग — ₹201",
-    "opt.pendulum": "पेंडुलम डाउजिंग एवं चक्र परीक्षण — ₹501",
-    "opt.hypno": "हिप्नोथेरेपी एवं माइंडसेट कोचिंग — ₹801",
-    "opt.holistic": "समग्र (संयुक्त) — ₹1,500",
+    "opt.general": "सामान्य परामर्श (अनुशंसित) - ₹501",
+    "opt.reiki": "रेकी ऊर्जा उपचार (ग्रैंड मास्टर) - ₹801",
+    "opt.numerology": "अंक ज्योतिष एवं जन्म चक्र - ₹1,101",
+    "opt.acupressure": "एक्यूप्रेशर एवं कलर थेरेपी - ₹501",
+    "opt.auricular": "ऑरिक्युलर थेरेपी (कान रिफ्लेक्सोलॉजी) - ₹501",
+    "opt.mudra": "मुद्रा हीलिंग कोचिंग - ₹201",
+    "opt.pendulum": "पेंडुलम डाउजिंग एवं चक्र परीक्षण - ₹501",
+    "opt.hypno": "हिप्नोथेरेपी एवं माइंडसेट कोचिंग - ₹801",
+    "opt.holistic": "समग्र (संयुक्त) - ₹1,500",
 
     // Footer
     "footer.desc": "समग्र कल्याण, ऊर्जा संतुलन और प्राकृतिक अहिंसक पद्धतियों के माध्यम से लोगों को दवा-मुक्त, ऊर्जावान जीवन जीने के लिए प्रेरित व मार्गदर्शित करना।",
@@ -533,7 +531,7 @@ const modalityDetailsI18n = {
       btnExplore: "Explore Other Modalities"
     },
     numerology: {
-      title: "Sacred & Mobile Numerology — Life Blueprint",
+      title: "Sacred & Mobile Numerology - Life Blueprint",
       tag: "Vibrational Science",
       intro: "Everything in the universe vibrates at a specific mathematical frequency. Numerology reveals the celestial blueprint encoded within your Date of Birth and Full Name.",
       highlights: [
@@ -629,7 +627,7 @@ const modalityDetailsI18n = {
       btnExplore: "अन्य पद्धतियां देखें"
     },
     numerology: {
-      title: "पवित्र एवं मोबाइल अंक ज्योतिष — जीवन ब्लूप्रिंट",
+      title: "पवित्र एवं मोबाइल अंक ज्योतिष - जीवन ब्लूप्रिंट",
       tag: "अंक तरंग विज्ञान",
       intro: "संसार की प्रत्येक वस्तु एक निश्चित गणितीय तरंग पर स्पंदित होती है। अंक ज्योतिष आपकी जन्मतिथि और पूरे नाम में छिपे ईश्वरीय ब्लूप्रिंट को उजागर करता है।",
       highlights: [

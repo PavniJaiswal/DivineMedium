@@ -41,9 +41,9 @@ function setLanguage(lang) {
 
   // Update document title & meta
   if (lang === "hi") {
-    document.title = "DivineMedium | अंशु जैसवाल — समग्र स्वास्थ्य एवं प्राकृतिक उपचार";
+    document.title = "DivineMedium | अंशु जैसवाल - समग्र स्वास्थ्य एवं प्राकृतिक उपचार";
   } else {
-    document.title = "DivineMedium | Ansshu Jaiswal — Holistic Wellness & Natural Healing";
+    document.title = "DivineMedium | Ansshu Jaiswal - Holistic Wellness & Natural Healing";
   }
 
   // Update Language Switcher UI buttons
